@@ -12,12 +12,10 @@ learning-goal: Nest reporter blocks inside command blocks to remix captions, cos
 learning-goal: Customize lists and debug simple event-driven scripts.
 
 heading: Exploring the Meme Generator
-  resource: Remixing Captions and Visuals [/bjc-r/cur/su_explorations/intro_pair/meme-1-explore.html]
-  resource: Pair Programming Swap [/bjc-r/cur/programming/guides/pair-programming-swap.html?1]
+  resource: Remixing Captions and Visuals [/bjc-r/cur/su_sp27/meme-1-explore.html]
 
 heading: Customizing Your Generator
-  resource: Adding Your Own Captions, Costumes, and Effects [/bjc-r/cur/su_explorations/intro_pair/meme-2-customize.html]
-  resource: Pair Programming Swap [/bjc-r/cur/programming/guides/pair-programming-swap.html?2]
+  resource: Adding Your Own Captions, Costumes, and Effects [/bjc-r/cur/su_sp27/meme-2-customize.html]
   resource: Submit on Moodle [/bjc-r/cur/programming/guides/export-and-submit-on-moodle.html]
 
 }
