@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <script type="text/javascript" src="/bjc-r/llab/loader.js"></script>
+        <title>Lab 1: Instant Meme &amp; Art Generator</title>
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-176402054-1"></script>
+        <script>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'UA-176402054-1');
+        </script>
+    </head>
+    <body>
+        <h2>Remixing Captions and Visuals</h2>
+        <p>
+            Modern social feeds, generative art tools, and game loot-boxes all rely on the same core programming pattern: combining <strong>events</strong> (like a click or tap) with <strong>randomness</strong> to remix existing pieces of text and media.
+        </p>
+
+        <div class="forYou">
+            <ol>
+                <li>
+                    Open the starter project:
+                    <a class="run" href="/bjc-r/prog/su_explorations/U1L1-MemeGenerator.xml"><strong>U1L1-MemeGenerator</strong></a>.
+                    (Make sure you are logged into your Snap<em>!</em> account so you can save your work.)
+                </li>
+                <li>
+                    Click the <strong>green flag</strong> at the top right of the stage a few times, then click directly on the sprite on the stage. Notice how each event triggers a different script.
+                </li>
+                <li>
+                    Look in the <strong>Operators</strong> (green) palette on the left to find the custom oval block <code>random caption</code>. Click it several times to see what it reports.
+                </li>
+                <li>
+                    Right-click (or control-click) on <code>random caption</code> and select <strong>edit...</strong> to see how <code>join</code> and <code>item (random) of (list)</code> snap together inside one another.
+                </li>
+            </ol>
+        </div>
+
+        <p class="alert quoteGreen">
+            <strong>Command vs. Reporter Blocks:</strong> Puzzle-piece blocks like <code>say</code> and <code>change color effect</code> are <em>commands</em>—they perform an action on the stage. Oval blocks like <code>random caption</code> are <em>reporters</em>—they compute a value and pass it into another block's input slot.
+        </p>
+
+        <div class="ifTime">
+            <ul>
+                <li>
+                    Drag a <code>pick random (1) to (100)</code> reporter from the green <strong>Operators</strong> palette into the input slot of the <code>change [color] effect by</code> block so the color shift is unpredictable every time you click.
+                </li>
+            </ul>
+        </div>
+    </body>
+</html>
