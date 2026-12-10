@@ -1,0 +1,21 @@
+title: Lab 0: Snap<em>!</em> Scavenger Hunt &amp; Onboarding
+
+{
+
+h2: Big Ideas
+big-idea: Navigate the Snap<em>!</em> visual programming environment and cloud account tools
+big-idea: Practice the Thursday studio workflow: reading blocks, commenting, and anonymous XML export
+
+h2: Activities
+learning-goal: Create a Snap<em>!</em> account and identify the Stage, Sprite Corral, Palettes, and Scripting Area.
+learning-goal: Snap, run, and clean up blocks across the Motion, Looks, and Operators palettes.
+learning-goal: Add right-click comments and export an anonymous <code>.xml</code> project file for Moodle.
+
+heading: Touring the Snap<em>!</em> Studio
+  resource: Accounts and the Snap<em>!</em> Workspace [/bjc-r/cur/su_sp27/hunt-1-workspace.html]
+
+heading: Blocks, Comments, and Exporting
+  resource: Snapping Blocks and Exporting XML [/bjc-r/cur/su_sp27/hunt-2-blocks-comments.html]
+  resource: Submit on Moodle [/bjc-r/cur/programming/guides/export-and-submit-on-moodle.html]
+
+}
