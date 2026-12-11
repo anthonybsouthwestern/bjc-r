@@ -11,10 +11,10 @@ learning-goal: Trigger scripts using green-flag, Stage-click, broadcast, and key
 learning-goal: Edit custom reporter blocks that select random items from curated lists.
 learning-goal: Manage Stage background templates, reset controls, and documented test cases.
 
-heading: Exploring the Meme Generator
-  resource: How Events, Templates, and Captions Work Together [/bjc-r/cur/su_sp27/meme-1-explore.html]
+heading: How the Meme Generator Works
+  resource: Events, Stage Templates, and Caption Sprites [/bjc-r/cur/su_sp27/meme-1-explore.html]
 
-heading: Customizing Your Meme Generator
-  resource: Customizing Captions, Backgrounds &amp; Tests [/bjc-r/cur/su_sp27/meme-2-customize.html]
+heading: Designing & Testing Curated Generators
+  resource: Separating Data from Logic & Testing Pairings [/bjc-r/cur/su_sp27/meme-2-customize.html]
 
 }
