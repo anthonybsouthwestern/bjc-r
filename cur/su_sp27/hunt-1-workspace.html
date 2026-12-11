@@ -3,36 +3,58 @@
     <head>
         <meta charset="utf-8">
         <script type="text/javascript" src="/bjc-r/llab/loader.js"></script>
-        <title>Lab 0: Accounts and the Snap! Workspace</title>
+        <title>Lab 0: Snap! Navigation, Coordinates, and Sequence</title>
     </head>
     <body>
-        <h2>Accounts and the Snap<em>!</em> Workspace</h2>
+        <h2>Snap<em>!</em> Navigation, Coordinates, and Sequence</h2>
         <p>
-            Welcome to our Thursday computing lab! Throughout the semester, we will use <strong>Snap<em>!</em></strong>—a visual, block-based programming language created at UC Berkeley—to test logic, remix media, and inspect how software works under the hood.
+            Welcome to our computing lab! Throughout the semester, we will use <strong>Snap<em>!</em></strong>—a visual, block-based programming language from UC Berkeley—to build interactive media, test logic, and inspect how software works under the hood. Today's lab establishes four foundational concepts: <strong>environment navigation</strong>, <strong>Stage vs. Sprites</strong>, <strong>(<em>x</em>, <em>y</em>) coordinates</strong>, and <strong>sequence vs. events</strong>.
+        </p>
+
+        <h3>1. The Four Zones of the Snap<em>!</em> Workspace</h3>
+        <ul>
+            <li><strong>Block Palettes (far left):</strong> Color-coded drawers (<em>Motion</em>, <em>Looks</em>, <em>Sound</em>, <em>Pen</em>, <em>Control</em>, <em>Sensing</em>, <em>Operators</em>, <em>Variables</em>) holding all available programming blocks.</li>
+            <li><strong>Scripting Area (center):</strong> The blank canvas where you snap blocks together into scripts and attach right-click comments.</li>
+            <li><strong>Stage (top right):</strong> The <code>480 &times; 360</code> screen where sprites move, speak, and stamp artwork when your scripts run.</li>
+            <li><strong>Sprite Corral (bottom right):</strong> The roster showing the <strong>Stage</strong> and every character or object (<em>sprite</em>) in your project.</li>
+        </ul>
+
+        <h3>2. Stage vs. Sprites &amp; the (<em>x</em>, <em>y</em>) Coordinate Grid</h3>
+        <p>
+            Snap<em>!</em> separates the background canvas from the movable actors on top of it:
+        </p>
+        <ul>
+            <li><strong>The Stage:</strong> A fixed <code>480 &times; 360</code> backdrop canvas. When the Stage is selected in the Sprite Corral, its middle tab is labeled <em>Backgrounds</em> and its <em>Motion</em> palette is empty because the Stage itself never moves.</li>
+            <li><strong>Sprites:</strong> Movable actors positioned in front of the Stage. Each sprite has its own <em>Costumes</em> tab and sits at an exact (<em>x</em>, <em>y</em>) location.</li>
+        </ul>
+        <p class="alert quoteGreen">
+            <strong>Reading Stage Coordinates:</strong> The exact center of the Stage is <code>(0, 0)</code>. Moving left decreases <em>x</em> down to <code>&minus;240</code>; moving right increases <em>x</em> up to <code>240</code>. Moving down decreases <em>y</em> down to <code>&minus;180</code>; moving up increases <em>y</em> up to <code>180</code>.
+        </p>
+
+        <h3>3. Sequence vs. Separate Event Hat Blocks</h3>
+        <p>
+            <strong>Sequence</strong> means that inside a single stack of puzzle-piece blocks, Snap<em>!</em> executes commands strictly one after another from top to bottom. Reordering two blocks inside a stack changes the order of actions on screen.
+        </p>
+        <p>
+            <strong>Events</strong> let a program respond to distinct triggers—such as clicking the green flag at startup, clicking a sprite or the Stage, or pressing a specific key. Each event trigger starts with its own rounded <strong>hat block</strong> (from the yellow <em>Control</em> palette). Because each hat block listens for a different moment in time, different triggers must stay as <strong>separate scripts</strong> in the Scripting Area rather than snapping together.
         </p>
 
         <div class="forYou">
             <ol>
                 <li>
-                    <strong>Open Snap<em>!</em> and create an account:</strong> Go to <a href="https://snap.berkeley.edu/run" target="_blank">snap.berkeley.edu/run</a>. Click the <strong>Cloud icon</strong> in the top toolbar and choose <strong>Signup...</strong> to create a free account so you can save backups as you work. Remember to keep your project contents anonymous. 
+                    <strong>Open Snap<em>!</em> and create an account:</strong> Go to <a href="https://snap.berkeley.edu/run" target="_blank">snap.berkeley.edu/run</a>. Click the <strong>Cloud icon</strong> in the top toolbar and choose <strong>Signup...</strong> to create a free account so you can save backups as you work.
                 </li>
                 <li>
-                    <strong>Locate the four main zones:</strong>
-                    <ul>
-                        <li><strong>Block Palettes (far left):</strong> Color-coded drawers (<em>Motion</em>, <em>Looks</em>, <em>Sound</em>, <em>Pen</em>, <em>Control</em>, <em>Sensing</em>, <em>Operators</em>, <em>Variables</em>) holding all available programming blocks.</li>
-                        <li><strong>Scripting Area (center):</strong> The blank canvas where you snap blocks together and add right-click comments.</li>
-                        <li><strong>Stage (top right):</strong> The screen where sprites move, speak, and draw when your scripts run.</li>
-                        <li><strong>Sprite Corral (bottom right):</strong> The panel showing every character or object (<em>sprite</em>) in your project, plus the Stage itself.</li>
-                    </ul>
+                    <strong>Load today's starter project:</strong> Download <code>U1L0-ScavengerHunt.xml</code> from Moodle and drag the file directly onto your open Snap<em>!</em> browser window.
                 </li>
                 <li>
-                    <strong>Open Thursday's starter file:</strong> Download <code>U1L0-ScavengerHunt.xml</code> from today's Moodle assignment and drag the file directly onto your open Snap<em>!</em> browser window.
+                    <strong>Inspect both the Stage and Alonzo:</strong> Click the <strong>Stage</strong> and <strong>Alonzo</strong> in the Sprite Corral (bottom-right) to see how their middle tabs and left-hand palettes differ, then follow the numbered tasks inside the workspace comments.
                 </li>
             </ol>
         </div>
 
-        <p class="alert quoteGreen">
-            <strong>Cloud Saves vs. Moodle Uploads:</strong> Saving to your Snap<em>!</em> cloud account is great for backing up work in progress, but <strong>Moodle is where labs are graded</strong>. Always export a fresh <code>.xml</code> file to your computer and upload it to Moodle before the deadline.
+        <p class="alert quoteBlue">
+            <strong>Cloud Saves vs. Moodle Uploads:</strong> Saving to your Snap<em>!</em> cloud account is great for backing up work in progress, but <strong>Moodle is where labs are graded</strong>. Always export a fresh <code>.xml</code> file via the File menu (page icon) &rarr; <strong>Export project...</strong> and upload it to Moodle before the deadline.
         </p>
     </body>
 </html>
