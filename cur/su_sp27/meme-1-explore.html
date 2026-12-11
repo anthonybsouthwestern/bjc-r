@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <script type="text/javascript" src="/bjc-r/llab/loader.js"></script>
+        <title>Lab 1: Exploring the Meme Generator</title>
+    </head>
+    <body>
+        <h2>Exploring the Meme Generator</h2>
+        <p>
+            Classic internet memes pair a full-frame reaction image with punchy <strong>top text</strong> (the setup) and <strong>bottom text</strong> (the twist). In this lab, you will use <strong>events</strong>, <strong>lists</strong>, and <strong>randomness</strong> in Snap<em>!</em> to coordinate a full-Stage template with independent top and bottom captions.
+        </p>
+
+        <div class="forYou">
+            <ol>
+                <li>
+                    <strong>Open the starter project:</strong> Go to Snap<em>!</em> (<a href="https://snap.berkeley.edu/run" target="_blank">snap.berkeley.edu/run</a>) and log in. Download the Lab 1 starter <code>.xml</code> file from today's Moodle assignment (released at the start of lab) and drag it onto your Snap<em>!</em> window.
+                </li>
+                <li>
+                    <strong>Predict before you click:</strong> Read the starter scripts in the <strong>Stage</strong> scripting area. Predict what will change on screen when you click the green flag versus when you click directly on the Stage.
+                </li>
+                <li>
+                    <strong>Run and observe:</strong> Click the <strong>green flag</strong>, then click the <strong>Stage</strong> several times to test your prediction.
+                </li>
+                <li>
+                    <strong>Trace how broadcasts coordinate the Stage and sprites:</strong> Select the caption sprites in the Sprite Corral (bottom-right) to see which event hat block triggers them and which green custom reporters supply their text.
+                </li>
+                <li>
+                    <strong>Preview the custom list reporters:</strong> In the green <strong>Operators</strong> palette, click the two custom meme reporters several times to see how random list selection creates <code>4 &times; 4 = 16</code> combinations from just eight starter lines.
+                </li>
+            </ol>
+        </div>
+
+        <p class="alert quoteGreen">
+            <strong>Stage vs. Sprites:</strong> The <strong>Stage</strong> is your full <code>480 &times; 360</code> background canvas—it holds <em>Backgrounds</em> instead of sprite costumes and cannot move. Sprites sit in front of the Stage and display speech bubbles at specific <code>(x, y)</code> positions.
+        </p>
+
+        <p class="alert quoteBlue">
+            <strong>Critical Computing Connection — Curated Templates vs. Generic AI Humor:</strong> Generative AI tools often produce generic, middle-of-the-road jokes averaged from millions of internet posts. By curating specific reaction images and writing tightly matched setup/punchline lists yourself, you control the comedic voice and shared context—and you can see why some random pairings land while others clash.
+        </p>
+    </body>
+</html>
