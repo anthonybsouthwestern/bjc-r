@@ -3,52 +3,36 @@
     <head>
         <meta charset="utf-8">
         <script type="text/javascript" src="/bjc-r/llab/loader.js"></script>
-        <title>Lab 1: Customizing Captions, Backgrounds &amp; Tests</title>
+        <title>Lab 1: Separating Data from Logic &amp; Testing Pairings</title>
     </head>
     <body>
-        <h2>Customizing Captions, Backgrounds &amp; Tests</h2>
+        <h2>Separating Data from Logic &amp; Testing Pairings</h2>
         <p>
-            Follow the steps below alongside the <strong>Deliverables Checklist</strong> inside your starter <code>.xml</code> project to build, verify, and document your custom meme generator.
+            Well-designed interactive programs separate <strong>content</strong> (your lists of captions and Stage reaction images) from <strong>control flow</strong> (what happens on clicks, broadcasts, and key presses). Follow the numbered checklist inside today's starter <code>.xml</code> project to customize, verify, and document your generator.
         </p>
 
         <div class="forYou">
             <ol>
                 <li>
-                    <strong>Curate &amp; comment both caption reporters:</strong> In the green <strong>Operators</strong> palette, right-click each custom meme reporter and choose <strong>edit...</strong>. Replace the starter lines with at least <strong>5 cohesive setups</strong> and <strong>5 matching punchlines</strong> on a theme of your choice (use the <strong><code>&#9668; &#9658;</code></strong> arrows on the <code>list</code> block to add slots). Right-click the Block Editor background to add a brief comment describing what the block reports, then click <strong>OK</strong>.
+                    <strong>Curate cohesive data lists:</strong> When you edit a list-based custom reporter in Snap<em>!</em>, you can expand or shrink its slots using the small <strong><code>&#9668; &#9658;</code></strong> arrows without rewriting any of the event scripts that call it. Always add a brief comment inside the Block Editor explaining what the reporter returns.
                 </li>
                 <li>
-                    <strong>Add full-Stage meme templates:</strong> Select the <strong>Stage</strong> in the Sprite Corral, open the <strong>Backgrounds</strong> tab above, and import or drag in at least <strong>2 more reaction images</strong> (4+ backgrounds total). Click the Stage to see how your images pair with your new captions.
+                    <strong>Manage Stage backgrounds:</strong> Selecting the <strong>Stage</strong> icon in the Sprite Corral switches the middle tabs from <em>Costumes</em> to <em>Backgrounds</em>, allowing you to import full-frame reaction images that cycle behind your sprites.
                 </li>
                 <li>
-                    <strong>In-Class Checkpoint (Steps 1–2):</strong> Flag down Dr. Anthony to demo your live meme generator and walk through your themed captions and Stage backgrounds before moving on.
+                    <strong>Pause for your In-Class Checkpoint:</strong> Once your custom captions and Stage backgrounds are working together, flag down Dr. Anthony for a live walkthrough before moving on to resets and test scripts.
                 </li>
                 <li>
-                    <strong>Add a Spacebar Stage reset:</strong> On the Stage, build a <code>when [space] key pressed</code> script (<strong>Control</strong>) that clears graphic effects and returns the Stage to its starting background (<strong>Looks</strong>).
+                    <strong>Build deterministic resets &amp; test keys:</strong> Relying purely on random clicks makes it hard to inspect specific edge cases. Adding keyboard shortcuts that reset graphic effects or jump directly to specific backgrounds lets you systematically verify how your captions pair with individual templates—and document your observations in attached comments.
                 </li>
                 <li>
-                    <strong>Build a 3-key documented test bench:</strong> On the Stage, create three key-press scripts (keys <code>1</code>, <code>2</code>, and <code>3</code>) that switch to different backgrounds and trigger a fresh meme broadcast. Run each key, then right-click each script and choose <strong>add comment</strong> to record what pairing appeared and why it worked or clashed.
-                </li>
-                <li>
-                    <strong>Clean up &amp; export anonymously:</strong> Remove any loose unattached blocks, update the <code>AI DISCLOSURE</code> comment on the Stage, and export via <strong>File menu (page icon) &rarr; Export project...</strong> as <code>Lab1.xml</code> (no student name in filename, comments, or Project notes).
+                    <strong>Practice workspace &amp; AI hygiene:</strong> Before exporting your final <code>.xml</code> file for Moodle, remove any unused scratch blocks, record any AI assistance accurately in the disclosure comment, and keep your name out of filenames, comments, and Project notes.
                 </li>
             </ol>
         </div>
 
-        <div class="ifTime">
-            <ul>
-                <li>
-                    <strong>Random color tint:</strong> Use <code>pick random (1) to (100)</code> (<strong>Operators</strong>) inside the Stage's <code>change [color] effect by</code> block.
-                </li>
-                <li>
-                    <strong>Sound effects:</strong> Import a short clip in the Stage's <strong>Sounds</strong> tab and trigger <code>play sound</code> on click.
-                </li>
-            </ul>
-        </div>
-
-        <div class="takeItFurther">
-            <p>
-                <strong>Optional Challenge — Reaction Cameo Sprite:</strong> Add a new character sprite that jumps to a random corner and says a short catchphrase whenever a new meme is broadcast.
-            </p>
-        </div>
+        <p class="alert quoteGreen">
+            <strong>Tip for Clean Testing:</strong> Right-clicking any script in Snap<em>!</em> and choosing <strong>duplicate</strong> copies the whole stack so you can quickly adapt a key-press test for another background, while <strong>add comment</strong> attaches your testing notes directly to that script.
+        </p>
     </body>
 </html>

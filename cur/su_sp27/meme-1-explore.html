@@ -3,40 +3,37 @@
     <head>
         <meta charset="utf-8">
         <script type="text/javascript" src="/bjc-r/llab/loader.js"></script>
-        <title>Lab 1: Exploring the Meme Generator</title>
+        <title>Lab 1: Events, Stage Templates, and Caption Sprites</title>
     </head>
     <body>
-        <h2>Exploring the Meme Generator</h2>
+        <h2>Events, Stage Templates, and Caption Sprites</h2>
         <p>
-            Classic internet memes pair a full-frame reaction image with punchy <strong>top text</strong> (the setup) and <strong>bottom text</strong> (the twist). In this lab, you will use <strong>events</strong>, <strong>lists</strong>, and <strong>randomness</strong> in Snap<em>!</em> to coordinate a full-Stage template with independent top and bottom captions.
+            Classic internet memes pair a full-frame reaction image with punchy <strong>top text</strong> (the setup) and <strong>bottom text</strong> (the twist). In Snap<em>!</em>, building this kind of interactive generator relies on three core programming ideas working together: <strong>event-driven coordination</strong>, <strong>lists</strong>, and <strong>randomness</strong>.
         </p>
 
         <div class="forYou">
             <ol>
                 <li>
-                    <strong>Open the starter project:</strong> Go to Snap<em>!</em> (<a href="https://snap.berkeley.edu/run" target="_blank">snap.berkeley.edu/run</a>) and log in. Download the Lab 1 starter <code>.xml</code> file from today's Moodle assignment (released at the start of lab) and drag it onto your Snap<em>!</em> window.
+                    <strong>Open the starter project in class:</strong> Go to Snap<em>!</em> (<a href="https://snap.berkeley.edu/run" target="_blank">snap.berkeley.edu/run</a>) and log in. Download the Lab 1 starter <code>.xml</code> file from today's Moodle assignment (unlocked at the start of lab) and drag it onto your Snap<em>!</em> window.
                 </li>
                 <li>
-                    <strong>Predict before you click:</strong> Read the starter scripts in the <strong>Stage</strong> scripting area. Predict what will change on screen when you click the green flag versus when you click directly on the Stage.
+                    <strong>Predict before you click:</strong> Read the starter scripts on the <strong>Stage</strong> and on the caption sprites in the Sprite Corral (bottom-right). Predict how a single click on the Stage updates both the background image and two separate text bubbles at once.
                 </li>
                 <li>
-                    <strong>Run and observe:</strong> Click the <strong>green flag</strong>, then click the <strong>Stage</strong> several times to test your prediction.
+                    <strong>Run and observe:</strong> Click the <strong>green flag</strong>, then click directly on the <strong>Stage</strong> several times to verify how events trigger changes across the project.
                 </li>
                 <li>
-                    <strong>Trace how broadcasts coordinate the Stage and sprites:</strong> Select the caption sprites in the Sprite Corral (bottom-right) to see which event hat block triggers them and which green custom reporters supply their text.
-                </li>
-                <li>
-                    <strong>Preview the custom list reporters:</strong> In the green <strong>Operators</strong> palette, click the two custom meme reporters several times to see how random list selection creates <code>4 &times; 4 = 16</code> combinations from just eight starter lines.
+                    <strong>Explore combinatorial randomness:</strong> In the green <strong>Operators</strong> palette, click the two custom text reporters several times. Notice how selecting one item at random from a list of $M$ setups and one item at random from a list of $N$ punchlines produces $M \times N$ possible combinations (for example, $4 \times 4 = 16$ starter memes, or $5 \times 5 = 25$ once expanded).
                 </li>
             </ol>
         </div>
 
         <p class="alert quoteGreen">
-            <strong>Stage vs. Sprites:</strong> The <strong>Stage</strong> is your full <code>480 &times; 360</code> background canvas—it holds <em>Backgrounds</em> instead of sprite costumes and cannot move. Sprites sit in front of the Stage and display speech bubbles at specific <code>(x, y)</code> positions.
+            <strong>Stage vs. Sprites in Snap<em>!</em>:</strong> The <strong>Stage</strong> is your full $480 \times 360$ background canvas—it holds <em>Backgrounds</em> instead of sprite costumes and cannot move with Motion blocks. Sprites sit in front of the Stage and display speech bubbles at specific $(x, y)$ coordinates.
         </p>
 
         <p class="alert quoteBlue">
-            <strong>Critical Computing Connection — Curated Templates vs. Generic AI Humor:</strong> Generative AI tools often produce generic, middle-of-the-road jokes averaged from millions of internet posts. By curating specific reaction images and writing tightly matched setup/punchline lists yourself, you control the comedic voice and shared context—and you can see why some random pairings land while others clash.
+            <strong>Critical Computing Connection — Curated Templates vs. Generic AI Humor:</strong> When you ask a generative AI tool to "write a funny meme," it often produces generic, middle-of-the-road jokes averaged from millions of internet posts. By curating specific reaction images and writing tightly matched setup and punchline lists yourself, you control the comedic voice, shared campus context, and constraints—and you can see directly why some random pairings hit while others clash.
         </p>
     </body>
 </html>
