@@ -3,18 +3,17 @@ title: Lab 0: Snap<em>!</em> Scavenger Hunt &amp; Onboarding
 {
 
 h2: Big Ideas
-big-idea: Navigate the Snap<em>!</em> visual programming environment and cloud account tools
-big-idea: Practice the Thursday lab workflow: reading blocks, editing blocks, testing, commenting, and anonymous XML export
+big-idea: Navigate the Snap<em>!</em> workspace, Stage vs. Sprite roles, and the (<em>x</em>, <em>y</em>) coordinate grid
+big-idea: Distinguish top-to-bottom command sequences, separate event hat blocks, and oval reporter blocks
 
 h2: Activities
-learning-goal: Create a Snap<em>!</em> account and identify the Stage, Sprite Corral, Palettes, and Scripting Area.
-learning-goal: Snap, run, and clean up blocks across the Motion, Looks, and Operators palettes.
-learning-goal: Add right-click comments and export an anonymous <code>.xml</code> project file for Moodle.
+learning-goal: Create a Snap<em>!</em> cloud account and identify the Stage, Sprite Corral, Palettes, and Scripting Area.
+learning-goal: Snap command and reporter blocks across Motion, Looks, Pen, Control, Operators, and Variables.
+learning-goal: Inspect a custom block, use Pen stamping and costumes, and document reasoning in workspace comments.
 
 heading: Touring the Snap<em>!</em> Studio
-  resource: Accounts and the Snap<em>!</em> Workspace [/bjc-r/cur/su_sp27/hunt-1-workspace.html]
+  resource: Snap! Navigation, Coordinates, and Sequence [/bjc-r/cur/su_sp27/hunt-1-workspace.html]
 
-heading: Blocks, Comments, and Exporting
-  resource: Snapping Blocks and Exporting XML [/bjc-r/cur/su_sp27/hunt-2-blocks-comments.html]
-
+heading: Blocks, Costumes, Pen, and Variables
+  resource: Block Snapping, Costumes, Pen Basics, and Variables [/bjc-r/cur/su_sp27/hunt-2-blocks-comments.html]
 }
