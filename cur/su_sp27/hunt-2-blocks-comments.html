@@ -3,39 +3,56 @@
     <head>
         <meta charset="utf-8">
         <script type="text/javascript" src="/bjc-r/llab/loader.js"></script>
-        <title>Lab 0: Snapping Blocks and Exporting XML</title>
+        <title>Lab 0: Block Snapping, Costumes, Pen Basics, and Variables</title>
     </head>
     <body>
-        <h2>Snapping Blocks, Comments, and Exporting</h2>
+        <h2>Block Snapping, Costumes, Pen Basics, and Variables</h2>
         <p>
-            In general, in our Thursday labs, you will explore the starter blocks, complete various tasks verifying your checkpoint progress one-on-one with Dr. Anthony, organize your workspace, and export an anonymous <code>.xml</code> file.
+            Visual block shapes in Snap<em>!</em> prevent syntax errors and show you how actions and data connect. Mastering how blocks snap together, how costumes and Pen stamps draw on the Stage, and how variables track program state prepares you for every lab in this course.
+        </p>
+
+        <h3>1. Command Blocks vs. Reporter Blocks</h3>
+        <ul>
+            <li>
+                <strong>Command blocks (puzzle-piece shape):</strong> Have notches on top and bumps on the bottom so they stack vertically in sequence. Command blocks perform actions—such as gliding to coordinates, switching costumes, stamping, or displaying a speech bubble.
+            </li>
+            <li>
+                <strong>Reporter blocks (oval shape):</strong> Blocks like <code>length of [ ]</code> or <code>join [ ] [ ]</code> compute or look up a value and report it back. Instead of stacking vertically, an oval reporter snaps <em>inside</em> another block's input slot. Clicking a reporter directly in the palette previews the value it returns.
+            </li>
+        </ul>
+
+        <h3>2. Costume &amp; Pen Basics (Drawing Persistent Trails)</h3>
+        <p>
+            A sprite can carry multiple poses or icons in its <em>Costumes</em> tab and switch among them with <code>next costume</code> or recolor them with <code>change [color] effect by ( )</code> (from purple <em>Looks</em>).
+        </p>
+        <p>
+            When you combine <em>Looks</em> blocks with the green <strong>Pen</strong> palette inside a <code>repeat ( )</code> loop, a sprite can stamp visual patterns across the Stage:
+        </p>
+        <ul>
+            <li><code>stamp</code> imprints a copy of the sprite's current costume onto the Stage layer behind all sprites.</li>
+            <li><code>clear</code> erases all stamped marks and pen trails from the Stage so you can start fresh.</li>
+        </ul>
+
+        <h3>3. Variables &amp; Custom Blocks</h3>
+        <p>
+            A <strong>variable</strong> (created in the orange <em>Variables</em> palette) is a named box that remembers a value across runs—for example, counting how many times a script has executed using <code>change [var v] by (1)</code> and resetting back to zero with <code>set [var v] to (0)</code>.
+        </p>
+        <p>
+            A <strong>custom block</strong> packages a reusable sequence of steps into a single named block so longer animations stay readable and easy to reuse.
         </p>
 
         <div class="forYou">
             <ol>
                 <li>
-                    <strong>Snapping and running scripts:</strong> Drag blocks into the center Scripting Area and snap them together like puzzle pieces. Click anywhere on a stack of blocks to run it immediately.
+                    <strong>Snap and test scripts:</strong> Drag blocks into the Scripting Area and snap them together where a white highlight bar appears. Click anywhere on a stack to run it immediately.
                 </li>
                 <li>
-                    <strong>Cleaning up extra blocks:</strong> Keep your scripting area tidy! To delete any unused or stray block, drag it back over the Block Palettes on the left and release the mouse.
+                    <strong>Attach comments to explain your reasoning:</strong> Right-click (or Control-click on a Mac) any script or block and choose <strong>add comment</strong> to answer the understanding questions inside the starter project. Drag a comment's bottom-right corner to resize it.
                 </li>
                 <li>
-                    <strong>Adding workspace comments:</strong> Right-click (or Control-click on a Mac) any empty spot in the Scripting Area and select <strong>add comment</strong>. You can drag the comment's bottom-right corner to resize it.
-                </li>
-                <li>
-                    <strong>Inspecting and commenting custom blocks:</strong> Right-click any custom block in the palette or scripting area and choose <strong>edit...</strong> to open the Block Editor. Inside that window, right-click the empty background to add a short comment explaining what the block does, then click <strong>OK</strong>.
-                </li>
-                <li>
-                    <strong>Complete your scavenger hunt checklist:</strong> Follow the instructions inside the yellow comment boxes in <code>U1L0-ScavengerHunt.xml</code> to complete today's tasks and update your top-right AI disclosure comment.
-                </li>
-                <li>
-                    <strong>Export anonymously:</strong> Click the <strong>File icon</strong> (top-left toolbar) &rarr; <strong>Export project...</strong>. Save the file without your name (for example, <code>Lab0.xml</code>) and upload it to Moodle.
+                    <strong>Inspect and edit custom blocks:</strong> Right-click a custom block in the palette and choose <strong>edit...</strong> to open the Block Editor, inspect its internal blocks, add a comment inside its workspace, and click <strong>OK</strong>.
                 </li>
             </ol>
         </div>
-
-        <p class="alert quoteBlue">
-            <strong>Privacy Check:</strong> Because Snap<em>!</em> files may be projected on the classroom screen during the semester, never type your name or identifying details inside Snap<em>!</em> comments or your <code>.xml</code> filename. Moodle automatically links your submission to your account.
-        </p>
     </body>
 </html>
