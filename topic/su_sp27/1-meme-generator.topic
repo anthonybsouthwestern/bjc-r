@@ -3,18 +3,18 @@ title: Lab 1: Interactive Meme Generator
 {
 
 h2: Big Ideas
-big-idea: Understand sequencing, events, and randomness in Snap<em>!</em>
-big-idea: Combine reporter blocks (composition) to generate dynamic text and visuals
+big-idea: Coordinate Stage backgrounds and sprites using events (green flag, clicks, broadcasts, and keys)
+big-idea: Combine custom list reporters and randomness to build a top-text / bottom-text meme generator
 
 h2: Activities
-learning-goal: Trigger scripts using green-flag, sprite-click, and keyboard events.
-learning-goal: Nest reporter blocks inside command blocks to remix captions, costumes, and graphic effects.
-learning-goal: Curate lists and build reset controls for interactive programs.
+learning-goal: Trigger scripts using green-flag, Stage-click, broadcast, and keyboard events.
+learning-goal: Edit custom reporter blocks that select random items from curated lists.
+learning-goal: Manage Stage background templates, reset controls, and documented test cases.
 
 heading: Exploring the Meme Generator
-  resource: Remixing Captions and Visuals [/bjc-r/cur/su_sp27/meme-1-explore.html]
+  resource: How Events, Templates, and Captions Work Together [/bjc-r/cur/su_sp27/meme-1-explore.html]
 
-heading: Customizing Your Generator
-  resource: Curating Lists, Costumes, and Controls [/bjc-r/cur/su_sp27/meme-2-customize.html]
+heading: Customizing Your Meme Generator
+  resource: Curating Captions, Stage Backgrounds, and Test Cases [/bjc-r/cur/su_sp27/meme-2-customize.html]
 
 }
