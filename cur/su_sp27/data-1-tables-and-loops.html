@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <script type="text/javascript" src="/bjc-r/llab/loader.js"></script>
+        <title>Lab 5: Tables, Loops, and Accumulators</title>
+    </head>
+    <body>
+        <h2>Tables, Loops, and Accumulators</h2>
+        <p>
+            Real data rarely arrives as one list of numbers. A spreadsheet, a class roster, or a day of orders has many records, and each record has several fields. In this lab you will represent a table in Snap<em>!</em>, then write small blocks that loop over its rows to summarize it.
+        </p>
+
+        <h3>1. A Table Is a List of Lists</h3>
+        <p>
+            A <strong>table</strong> is a list whose items are themselves lists. Each item of the outer list is one <strong>row</strong>, and each item of a row is one <strong>column</strong> value. To reach one value you use <code>item</code> twice: first to pick the row, then to pick the column inside that row.
+        </p>
+        <ul>
+            <li><code>item (2) of (table)</code> reports an entire row, which is itself a list.</li>
+            <li><code>item (3) of (item (2) of (table))</code> reports the third value of the second row.</li>
+            <li>Every row must keep its values in the same order; column 3 means the same thing in every row.</li>
+            <li><code>length of (table)</code> counts rows, not individual values.</li>
+        </ul>
+
+        <h3>2. Visiting Every Row with For Each</h3>
+        <p>
+            <code>for each (item) in (list)</code> runs its blocks once for every item, with the orange variable holding the current item. You do not manage a position counter yourself, so there is no starting position to get wrong. You can rename the orange variable to something that says what each item is, such as <em>row</em>.
+        </p>
+
+        <h3>3. Script Variables and the Accumulator Pattern</h3>
+        <p>
+            A <strong>script variable</strong> exists only while one block runs, and a fresh one is made each time the block is called. Unlike a global variable, it cannot carry a leftover value from an earlier run. Many summaries follow the same three steps:
+        </p>
+        <ol>
+            <li>Set a script variable to a starting value before the loop.</li>
+            <li>Update it once per item inside the loop.</li>
+            <li>Report it after the loop, when every item has been visited.</li>
+        </ol>
+        <p>
+            A <strong>sum</strong> starts at 0 and adds each value. An <strong>average</strong> is the sum divided by how many items were added, so a good block for the average calls the blocks for the sum and the count instead of repeating their loops.
+        </p>
+
+        <div class="forYou">
+            <ol>
+                <li>
+                    <strong>Open Snap<em>!</em> and load today's starter project:</strong> Go to <a href="https://snap.berkeley.edu/run" target="_blank">snap.berkeley.edu/run</a>, log in, and drag the starter <code>.xml</code> file onto your Snap<em>!</em> window.
+                </li>
+                <li>
+                    <strong>Predict before you click:</strong> Work out what each table expression should report, then click to check.
+                </li>
+                <li>
+                    <strong>Trace a loop by hand:</strong> For the first few passes, write down the value of the accumulator after each row.
+                </li>
+            </ol>
+        </div>
+
+        <p class="alert quoteGreen">
+            <strong>Start, Update, Report:</strong> When a loop total comes out wrong, check three places: the starting value, what changes on each pass, and whether the report happens after the loop or inside it.
+        </p>
+
+        <p class="alert quoteBlue">
+            <strong>Critical Computing Connection &mdash; Who Is in the Table?</strong> A table holds only the records someone chose to collect. Every sum and average describes those records, not the whole world, so ask who or what was left out before trusting a summary.
+        </p>
+    </body>
+</html>

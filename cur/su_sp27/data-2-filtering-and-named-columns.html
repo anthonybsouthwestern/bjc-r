@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <script type="text/javascript" src="/bjc-r/llab/loader.js"></script>
+        <title>Lab 5: Filtering and Naming Columns</title>
+    </head>
+    <body>
+        <h2>Filtering and Naming Columns</h2>
+        <p>
+            Summaries become more useful when you can ask about part of a table: only the busy days, only one category, only the rows that meet a rule. You can do that by building a new table from the rows you want, then handing it to the same blocks that summarize a whole table.
+        </p>
+
+        <h3>1. Filtering: Build a New Table</h3>
+        <p>
+            To <strong>filter</strong> a table, follow the same pattern as an accumulator, but the accumulator is a list:
+        </p>
+        <ol>
+            <li>Start with a new, empty list. A <code>list</code> block with all its slots removed makes one.</li>
+            <li>Inside <code>for each</code>, use an <code>if</code> to test each row.</li>
+            <li>When the test is true, <code>add</code> the whole row to the new list.</li>
+            <li>Report the new list after the loop.</li>
+        </ol>
+        <p>
+            Because the result is a table with the same layout as the original, any block that accepts a table accepts a filtered table too. Building blocks that take a table as an input is what lets them be combined.
+        </p>
+
+        <h3>2. The Cutoff Is a Decision</h3>
+        <p>
+            Whether a rule uses <em>at least</em> or <em>more than</em> decides which rows on the boundary are kept. Test a filter at its cutoff: the row that sits exactly on the cutoff is the one that shows whether you got the edge right. Also create the new list inside the block, not outside it. A list made once and added to on every call keeps growing, and each call would report old rows along with new ones.
+        </p>
+
+        <h3>3. Naming Columns</h3>
+        <p>
+            A script that says <em>item 3 of the row</em> forces every reader to remember what column 3 means. A small block that reports one column under a descriptive name makes scripts read like plain language, and it puts the column number in exactly one place. If the table is reordered later, you change that one block instead of every script that touched the column.
+        </p>
+
+        <div class="forYou">
+            <ol>
+                <li>
+                    <strong>Predict by scanning the table:</strong> Before you test a filter, decide by hand which rows should survive and what their total and average should be.
+                </li>
+                <li>
+                    <strong>Test at the cutoff:</strong> Change the rule slightly, such as from <em>at least</em> to <em>more than</em>, and find the one row that changes.
+                </li>
+                <li>
+                    <strong>Replace numbers with names:</strong> Follow the workspace comments, then run your earlier tests again. If the results do not change, the refactoring worked.
+                </li>
+            </ol>
+        </div>
+
+        <p class="alert quoteGreen">
+            <strong>Reuse Beats Copying:</strong> If you copy a loop into a second block, a fix to one copy will not reach the other. Small blocks that call each other keep each idea in one place.
+        </p>
+
+        <p class="alert quoteBlue">
+            <strong>Critical Computing Connection &mdash; A Summary Is a Choice:</strong> Choosing a cutoff or a category changes the story the numbers tell. The same table can support a different headline depending on which rows are kept, so a responsible analyst reports the filter along with the result.
+        </p>
+    </body>
+</html>
