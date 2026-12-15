@@ -3,36 +3,58 @@
     <head>
         <meta charset="utf-8">
         <script type="text/javascript" src="/bjc-r/llab/loader.js"></script>
-        <title>Lab 1: Separating Data from Logic &amp; Testing Pairings</title>
+        <title>Lab 1: Randomness, Loops, and Your First Block</title>
     </head>
     <body>
-        <h2>Separating Data from Logic &amp; Testing Pairings</h2>
+        <h2>Randomness, Loops, and Your First Block</h2>
         <p>
-            Well-designed interactive programs separate <strong>content</strong> (your lists of captions and Stage reaction images) from <strong>control flow</strong> (what happens on clicks, broadcasts, and key presses). Follow the numbered checklist inside today's starter <code>.xml</code> project to customize, verify, and document your generator.
+            Once a program can respond to events and remember values, it can also surprise you. In this part of the lab, you will use <strong>randomness</strong> and a <strong>loop</strong> to scatter stickers across the Stage differently every time, and then package your work as a reusable <strong>custom block</strong>.
         </p>
+
+        <h3>1. Randomness: A New Value Each Time</h3>
+        <p>
+            The <code>pick random</code> reporter (from the green <em>Operators</em> palette) chooses a number between two limits. It makes a <strong>fresh choice every time it runs</strong>, not once when you drag it into a block. Placed inside a loop, it gives a different value on every pass.
+        </p>
+        <ul>
+            <li>The <strong>range</strong> you choose controls what outcomes are possible. Use what you learned about Stage coordinates in Lab 0 to keep stickers on the screen.</li>
+            <li>Randomness can be limited to <em>some</em> parts of a program. A key can fix one choice (such as the background) while everything else stays random.</li>
+        </ul>
+
+        <h3>2. Loops: Same Steps, Fresh Values</h3>
+        <p>
+            A <code>repeat</code> loop runs the same stack of blocks again and again. The steps stay the same, but anything that reads a random value or an advancing costume can come out differently on each pass. In Lab 0, you used a loop to stamp a trail of costumes; now each stamp lands somewhere new.
+        </p>
+
+        <h3>3. Custom Blocks: Naming a Job</h3>
+        <p>
+            When a group of blocks does one clear job, you can give it a name with <strong>Make a block</strong>. The new block hides the details and keeps your scripts short.
+        </p>
+        <ul>
+            <li>You can use the block in many scripts without copying its steps.</li>
+            <li>If you improve the block, every script that uses it improves too.</li>
+            <li>A good custom block does one job that you can describe in a sentence.</li>
+        </ul>
 
         <div class="forYou">
             <ol>
                 <li>
-                    <strong>Curate cohesive data lists:</strong> When you edit a list-based custom reporter in Snap<em>!</em>, you can expand or shrink its slots using the small <strong><code>&#9668; &#9658;</code></strong> arrows without rewriting any of the event scripts that call it. Always add a brief comment inside the Block Editor explaining what the reporter returns.
+                    <strong>Build the loop first:</strong> Follow the workspace comments to scatter stickers with a loop and <code>pick random</code>. Click the Stage several times and check that every layout is different.
                 </li>
                 <li>
-                    <strong>Manage Stage backgrounds:</strong> Selecting the <strong>Stage</strong> icon in the Sprite Corral switches the middle tabs from <em>Costumes</em> to <em>Backgrounds</em>, allowing you to import full-frame reaction images that cycle behind your sprites.
+                    <strong>Then make the block:</strong> Right-click an empty spot in the Scripting Area and choose <strong>make a block...</strong>. Move your working loop into the Block Editor, add a comment explaining what it does, and click <strong>OK</strong>.
                 </li>
                 <li>
-                    <strong>Pause for your In-Class Checkpoint:</strong> Once your custom captions and Stage backgrounds are working together, flag down Dr. Anthony for a live walkthrough before moving on to resets and test scripts.
-                </li>
-                <li>
-                    <strong>Build deterministic resets &amp; test keys:</strong> Relying purely on random clicks makes it hard to inspect specific edge cases. Adding keyboard shortcuts that reset graphic effects or jump directly to specific backgrounds lets you systematically verify how your captions pair with individual templates and document your observations in attached comments.
-                </li>
-                <li>
-                    <strong>Practice workspace &amp; AI hygiene:</strong> Before exporting your final <code>.xml</code> file for Moodle, remove any unused blocks, record any AI assistance accurately in the disclosure comment, and keep your name out of filenames, comments, and Project notes.
+                    <strong>Test with keys:</strong> Use key presses to lock one choice and watch what stays random. Record what you notice in attached comments.
                 </li>
             </ol>
         </div>
 
         <p class="alert quoteGreen">
-            <strong>Tip for Clean Testing:</strong> Right-clicking any script in Snap<em>!</em> and choosing <strong>duplicate</strong> copies the whole stack so you can quickly adapt a key-press test for another background, while <strong>add comment</strong> attaches your testing notes directly to that script.
+            <strong>Build First, Then Package:</strong> Get the steps working in an ordinary script before turning them into a block. A block should name something that already works, so you can tell whether a problem is in the steps or in how you wrapped them.
+        </p>
+
+        <p class="alert quoteBlue">
+            <strong>Tip &mdash; Locking vs. Random:</strong> When you test, ask two questions: <em>What did this key lock in?</em> and <em>What still changed?</em> Writing down both answers shows you understand where the randomness lives.
         </p>
     </body>
 </html>
