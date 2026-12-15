@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <script type="text/javascript" src="/bjc-r/llab/loader.js"></script>
+        <title>Lab 2: Abstraction, Inputs, and Nested Patterns</title>
+    </head>
+    <body>
+        <h2>Abstraction, Inputs, and Nested Patterns</h2>
+        <p>
+            Once you can draw one shape, the next question is how to draw many. Copying the same loop for every triangle, hexagon, and octagon quickly clutters your workspace. A custom block hides the steps behind a name. A custom block <em>with inputs</em> goes further: it lets the same steps work for many different values.
+        </p>
+
+        <h3>1. Inputs: Blanks You Fill In When You Use the Block</h3>
+        <p>
+            An <strong>input</strong> is a named blank in a block's title. When you use the block, you fill the blank with a value. Inside the block's definition, the input appears as an orange variable that you can drag into any slot, so the steps use whatever value was filled in.
+        </p>
+        <ul>
+            <li>Make something an input when its value <em>changes from one use to the next</em>, such as how big a shape is.</li>
+            <li>Leave something inside the block when it <em>never changes</em>, such as the fact that a shape closes with a full circle of turning.</li>
+        </ul>
+
+        <h3>2. Inputs Can Carry the Math</h3>
+        <p>
+            The Rule of 360 means a shape-drawing block does not need a separate input for the turn angle. The number of sides already determines it: 360 divided by the number of sides. Computing a value from an input, instead of asking for it, keeps the block simple to use and makes it hard to give inconsistent values that would leave a shape open.
+        </p>
+        <ul>
+            <li>With few sides, the turns are big and the shape has sharp corners.</li>
+            <li>With many sides, the turns are small and the shape approaches a circle.</li>
+        </ul>
+
+        <h3>3. Nested Loops: A Pattern Made of Shapes</h3>
+        <p>
+            Put a shape-drawing block inside a second <code>repeat</code> loop, with a small <code>turn</code> between copies, and a single shape becomes a pinwheel or a flower. The outer loop repeats the shape; each shape contains a loop of its own. Loops inside loops <strong>multiply</strong>: twelve copies of a four-sided shape take 12 &times; 4 = 48 moves.
+        </p>
+        <ul>
+            <li>A closed shape ends where it started and facing the same way, so the next copy can begin right away with no repositioning.</li>
+            <li>The Rule of 360 applies again: the turns between copies must also add up to 360 degrees for the whole pattern to close.</li>
+            <li>Changing the pen color a little after each copy shows the order the shapes were drawn.</li>
+        </ul>
+
+        <div class="forYou">
+            <ol>
+                <li>
+                    <strong>Read before you build:</strong> Right-click the block already in the starter project and choose <strong>edit...</strong> to see how its steps use an input. Click <strong>Cancel</strong> when finished.
+                </li>
+                <li>
+                    <strong>Build the shape block first:</strong> Follow the workspace comments to make a block with inputs, then test it with a few small and large values before using it anywhere else.
+                </li>
+                <li>
+                    <strong>Then nest:</strong> Place your working block inside a second loop to build a pattern, and describe in a comment why the pattern closes.
+                </li>
+            </ol>
+        </div>
+
+        <p class="alert quoteGreen">
+            <strong>Test the Extremes:</strong> A block that works for one value can fail at the edges. Try the smallest sensible input and an unusually large one, and ask what each should draw before you run it. Surprises tell you where your assumptions about the block are wrong.
+        </p>
+
+        <p class="alert quoteBlue">
+            <strong>Critical Computing Connection &mdash; Order Plus a Little Disorder:</strong> Moln&aacute;r became known for what she called &ldquo;1% disorder&rdquo;: strict geometric rules with a small, deliberately chosen amount of chance mixed in. In this lab nothing is random, so every difference in your drawings comes directly from the numbers you pass to your blocks.
+        </p>
+    </body>
+</html>

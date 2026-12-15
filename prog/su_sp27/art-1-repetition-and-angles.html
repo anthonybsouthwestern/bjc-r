@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <script type="text/javascript" src="/bjc-r/llab/loader.js"></script>
+        <title>Lab 2: Turtle Geometry, Loops, and the Rule of 360</title>
+    </head>
+    <body>
+        <h2>Turtle Geometry, Loops, and the Rule of 360</h2>
+        <p>
+            In 1968, the artist Vera Moln&aacute;r (1924&ndash;2023) gained access to a computer at a university lab and began writing short programs that steered a mechanical pen plotter. Her drawings came from simple rules&mdash;lines, squares, rotations&mdash;repeated with small changes. Today you will do something similar with a Snap<em>!</em> sprite that draws as it moves. Two ideas make it work: a sprite has a <strong>position and a heading</strong>, and a <strong>loop</strong> repeats a few steps to build a whole shape.
+        </p>
+
+        <h3>1. A Sprite Is a Turtle</h3>
+        <p>
+            Every sprite always has two facts about it: <em>where it is</em> and <em>which way it faces</em> (its <strong>heading</strong>). Drawing commands read and change these two facts one step at a time, so each command starts from wherever the last one finished.
+        </p>
+        <ul>
+            <li><code>move</code> slides the sprite forward along its heading. It changes the position but not the heading.</li>
+            <li><code>turn</code> rotates the sprite clockwise. It changes the heading but not the position.</li>
+            <li><code>pen down</code> makes every move leave a line; <code>pen up</code> lets the sprite relocate without drawing. Lift the pen before any move you do not want drawn.</li>
+        </ul>
+
+        <h3>2. Loops Draw Shapes</h3>
+        <p>
+            A square is the same two steps, <code>move</code> then <code>turn</code>, done four times. A <code>repeat</code> loop runs those steps again and again. The blocks inside the loop never change, but the turtle starts each pass from a new position and heading, so each pass draws a new side.
+        </p>
+
+        <h3>3. The Rule of 360</h3>
+        <p>
+            When a closed shape is finished, the turtle is back where it started and facing the way it started. Facing the same direction again means all of its turns added up to one full circle: <strong>360 degrees</strong>. For a regular shape with <em>N</em> sides, every turn is the same, so each turn is <strong>360 &divide; <em>N</em></strong>.
+        </p>
+        <ul>
+            <li>Triangle (3 sides): 360 &divide; 3 = 120 degrees per turn.</li>
+            <li>Square (4 sides): 360 &divide; 4 = 90 degrees per turn.</li>
+            <li>Hexagon (6 sides): 360 &divide; 6 = 60 degrees per turn.</li>
+            <li>Octagon (8 sides): 360 &divide; 8 = 45 degrees per turn.</li>
+        </ul>
+        <p>
+            The turn is how far the turtle <em>rotates</em>, not the size of the corner inside the shape. That is why a triangle with 60-degree inside corners needs 120-degree turns.
+        </p>
+
+        <div class="forYou">
+            <ol>
+                <li>
+                    <strong>Open Snap<em>!</em> and load today's starter project:</strong> Go to <a href="https://snap.berkeley.edu/run" target="_blank">snap.berkeley.edu/run</a>, log in, and drag the starter <code>.xml</code> file onto your Snap<em>!</em> window.
+                </li>
+                <li>
+                    <strong>Predict before you click:</strong> Read the starter script on Alonzo's scripting area. Predict what shape it draws, where Alonzo finishes, and which way he is facing.
+                </li>
+                <li>
+                    <strong>Run and observe:</strong> Click the <strong>green flag</strong>, compare the result to your prediction, and follow the instructions in the workspace comments.
+                </li>
+            </ol>
+        </div>
+
+        <p class="alert quoteGreen">
+            <strong>Why the Rule of 360 Works:</strong> A closed shape ends with the turtle back at its starting point and heading. A turtle can only face the same direction again if its turns made one full circle, so the turns always add up to 360 degrees, whatever the shape.
+        </p>
+
+        <p class="alert quoteBlue">
+            <strong>Critical Computing Connection &mdash; Rules You Can Read:</strong> When an image generator produces a picture, there is no short list of steps you can read to explain why a given line sits where it does. A turtle program is the opposite: every line on the Stage traces back to a specific block and number, so if a shape looks wrong, you can find the exact step responsible and fix it.
+        </p>
+    </body>
+</html>
