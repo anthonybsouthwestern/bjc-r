@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <script type="text/javascript" src="/bjc-r/llab/loader.js"></script>
+        <title>Lab 4: Debugging Plausible Code and Building Checkers</title>
+    </head>
+    <body>
+        <h2>Debugging Plausible Code and Building Checkers</h2>
+        <p>
+            Good debugging is a repeatable investigation, not guessing. Each symptom you observe is a clue to a cause, and the fix you choose should be the smallest change that removes that symptom.
+        </p>
+
+        <h3>1. A Debugging Routine</h3>
+        <ol>
+            <li><strong>Reproduce it:</strong> Run the program the same way twice. A bug you can repeat is a bug you can study.</li>
+            <li><strong>Write down the symptom:</strong> Describe exactly what you saw and what you expected.</li>
+            <li><strong>Trace to the cause:</strong> Follow the values by hand until you find the first place they differ from what you expected.</li>
+            <li><strong>Change one thing, then retest:</strong> If you change two things at once, you cannot tell which change mattered.</li>
+        </ol>
+
+        <h3>2. Where Bugs in Loops Usually Hide</h3>
+        <ul>
+            <li><strong>Setup:</strong> values that should be reset before a loop starts, but are not, so results carry over between runs.</li>
+            <li><strong>Boundaries:</strong> counting from the wrong starting position, or stopping one pass early or late.</li>
+            <li><strong>Typed-in numbers:</strong> sizes that should come from the data (such as the length of a list) but were typed in, so they break when the data changes.</li>
+            <li><strong>Positions:</strong> reading the wrong position in a list, or using the same position on every pass instead of the one the loop is on.</li>
+        </ul>
+
+        <h3>3. Checkers: A Block That Answers One Question</h3>
+        <p>
+            A long comparison buried inside a loop is hard to read and hard to test. Moving it into a <strong>predicate</strong> with inputs gives the idea a name, makes the loop read like plain language, and lets you click-test the check by itself with any values you like.
+        </p>
+        <ul>
+            <li>Test the checker with a matching value, a non-matching value, and an unusual value, such as a position that does not exist.</li>
+            <li>Ask whether the checker is <em>fair</em>. A comparison that demands an exact match may reject answers a person would accept.</li>
+        </ul>
+
+        <div class="forYou">
+            <ol>
+                <li>
+                    <strong>Collect symptoms first:</strong> Run the program twice before changing anything, and list everything that looks wrong.
+                </li>
+                <li>
+                    <strong>Fix one cause at a time:</strong> After each change, run the program again twice. Note which symptom disappeared.
+                </li>
+                <li>
+                    <strong>Then build and test the checker:</strong> Follow the workspace comments to make a predicate and test it at its edges.
+                </li>
+            </ol>
+        </div>
+
+        <p class="alert quoteGreen">
+            <strong>Test Twice in a Row:</strong> A program that works on its first run and misbehaves on its second almost always carries a value over from the earlier run. Running twice costs seconds and catches a whole family of mistakes.
+        </p>
+
+        <p class="alert quoteBlue">
+            <strong>Critical Computing Connection &mdash; Who Decides What Counts as Correct?</strong> Every automatic grader, from a quiz script to a plagiarism checker, encodes someone's idea of a right answer. When that idea is narrow, such as an exact spelling, correct answers can be marked wrong, and the cost falls on the person being graded.
+        </p>
+    </body>
+</html>
