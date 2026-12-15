@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <script type="text/javascript" src="/bjc-r/llab/loader.js"></script>
+        <title>Lab 6: General Blocks and Test Lists</title>
+    </head>
+    <body>
+        <h2>General Blocks and Test Lists</h2>
+        <p>
+            In Lab 5 you wrote blocks that summarized one particular table. A block becomes far more useful when it works on <em>any</em> list of numbers, because the same block can then summarize a column of temperatures, a column of prices, or a list a friend sends you. In this lab you build such blocks yourself, with a written description of what they must do and no step-by-step instructions.
+        </p>
+
+        <h3>1. From a Specific Block to a General One</h3>
+        <p>
+            A block that reads a particular column of a particular table has details baked in: which column, which row layout, which variable. To generalize it, ask which of those details are really part of the job. Summing a list of numbers needs only the numbers; where they came from is someone else's concern. Moving that concern outside the block lets the same block work on many sources.
+        </p>
+
+        <h3>2. A Specification Comes First</h3>
+        <p>
+            A <strong>specification</strong> says what a block must report for each kind of input, including the unusual ones. Before you build, decide for yourself what correct looks like by working out the answers by hand.
+        </p>
+
+        <h3>3. Test Lists You Can Check by Hand</h3>
+        <p>
+            A good set of test lists is small enough to check in your head and varied enough to expose mistakes. Useful kinds of test lists include:
+        </p>
+        <ul>
+            <li>an ordinary list with a few different values;</li>
+            <li>a list with just one item;</li>
+            <li>a list in which the winning value appears twice;</li>
+            <li>a list in which every value is negative;</li>
+            <li>an empty list, when the specification says what to report for one.</li>
+        </ul>
+        <p>
+            When a test does not match your prediction, trace the block by hand on that list before changing anything. The trace shows <em>why</em> the block reports what it does, which is faster than guessing.
+        </p>
+
+        <div class="forYou">
+            <ol>
+                <li>
+                    <strong>Open Snap<em>!</em> and load today's starter project:</strong> Go to <a href="https://snap.berkeley.edu/run" target="_blank">snap.berkeley.edu/run</a>, log in, and drag the starter <code>.xml</code> file onto your Snap<em>!</em> window.
+                </li>
+                <li>
+                    <strong>Predict first:</strong> Work out each expected result by hand before you build or click anything.
+                </li>
+                <li>
+                    <strong>Build from the specification:</strong> Use what you learned in earlier labs, and test after each block.
+                </li>
+            </ol>
+        </div>
+
+        <p class="alert quoteGreen">
+            <strong>Passing Easy Tests Proves Little:</strong> A block that works on one typical list may fail on a list with one item, a tie, or only negative numbers. The unusual tests are the ones that teach you something.
+        </p>
+
+        <p class="alert quoteBlue">
+            <strong>Critical Computing Connection &mdash; Trust, but Test:</strong> Software that summarizes data is usually written once and then reused on data its author never saw. Tests chosen from unusual cases are how developers earn trust in code they will not be there to supervise.
+        </p>
+    </body>
+</html>
