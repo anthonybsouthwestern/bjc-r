@@ -1,0 +1,20 @@
+title: Lab 4: AI-Code Detective
+
+{
+
+h2: Big Ideas
+big-idea: Store ordered collections in lists, read them by position, and keep parallel lists aligned
+big-idea: Trace and debug plausible-looking code instead of trusting it, and package a check as a predicate
+
+h2: Activities
+learning-goal: Use item of and length of with 1-based positions, and predict what a missing position reports.
+learning-goal: Trace a loop by hand, recording the values of its variables on each pass.
+learning-goal: Diagnose and fix bugs in setup, boundaries, typed-in numbers, and list positions, one change at a time.
+learning-goal: Build a predicate with inputs, test it at its edges, and judge whether its check is fair.
+
+heading: Lists and Tracing
+  resource: Lists, Positions, and Tracing State [/bjc-r/cur/su_sp27/detective-1-lists-and-tracing.html]
+
+heading: Debugging and Checkers
+  resource: Debugging Plausible Code and Building Checkers [/bjc-r/cur/su_sp27/detective-2-debugging-and-checkers.html]
+}
