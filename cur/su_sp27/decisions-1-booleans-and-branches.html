@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <script type="text/javascript" src="/bjc-r/llab/loader.js"></script>
+        <title>Lab 3: Booleans and Branches</title>
+    </head>
+    <body>
+        <h2>Booleans and Branches</h2>
+        <p>
+            Almost every app you use makes decisions: whether a password is acceptable, whether a game is won, whether a message looks like spam. Underneath, each decision is a yes/no question, and the program <strong>branches</strong> depending on the answer. In this lab you will build a number-guessing game whose rules are decisions, and then test those decisions where they are most likely to break.
+        </p>
+
+        <h3>1. Questions with True or False Answers</h3>
+        <p>
+            A value that is only ever <code>true</code> or <code>false</code> is called a <strong>Boolean</strong>. Blocks that report a Boolean are <strong>predicates</strong>, and they have a hexagonal shape that fits only into hexagonal slots, such as the condition of an <code>if</code> block.
+        </p>
+        <ul>
+            <li>The comparison blocks <code>&lt;</code>, <code>=</code>, and <code>&gt;</code> each ask one question about two values.</li>
+            <li>Snap<em>!</em> does not show <em>at most</em>, <em>at least</em>, or <em>not equal</em> blocks in the palette. Right-click a comparison block and choose <strong>relabel...</strong> to find them, or build them by combining the blocks you do have.</li>
+        </ul>
+
+        <h3>2. Combining Questions</h3>
+        <ul>
+            <li><code>and</code> reports true only when <em>both</em> sides are true.</li>
+            <li><code>or</code> reports true when <em>at least one</em> side is true.</li>
+            <li><code>not</code> flips true to false and false to true.</li>
+        </ul>
+        <p>
+            Evaluate an expression from the inside out: work out the smallest tests first, then combine them. Each side of an <code>and</code> or <code>or</code> must be a <em>complete</em> true/false test. In everyday English we say &ldquo;x is between 1 and 100,&rdquo; but a program needs two separate tests joined together, one for each end of the range.
+        </p>
+
+        <h3>3. Branches and Reporters That Decide</h3>
+        <p>
+            An <code>if</code> block runs its stack only when its condition is true. An <code>if else</code> block always runs exactly one of two stacks. To choose among three or more outcomes, put another <code>if else</code> inside the else of the first. The tests are checked from the top down, the first true one wins, and the final else catches everything that is left.
+        </p>
+        <ul>
+            <li>A custom <strong>reporter</strong> hands a value back with <code>report</code>, which also ends the block immediately.</li>
+            <li>A custom <strong>predicate</strong> is a reporter that reports only true or false.</li>
+            <li><code>join</code> glues pieces together as text (7 and 3 become 73), while <code>+</code> adds numbers (7 + 3 is 10). Whatever the player types into an <code>ask</code> block arrives as text, though text that looks like a number is compared as a number.</li>
+        </ul>
+
+        <div class="forYou">
+            <ol>
+                <li>
+                    <strong>Open Snap<em>!</em> and load today's starter project:</strong> Go to <a href="https://snap.berkeley.edu/run" target="_blank">snap.berkeley.edu/run</a>, log in, and drag the starter <code>.xml</code> file onto your Snap<em>!</em> window.
+                </li>
+                <li>
+                    <strong>Predict before you click:</strong> Find the expressions made of comparisons and joiners. Work out what each one reports before you click it.
+                </li>
+                <li>
+                    <strong>Run and observe:</strong> Click the <strong>green flag</strong>, play the starter game, and follow the instructions in the workspace comments.
+                </li>
+            </ol>
+        </div>
+
+        <p class="alert quoteGreen">
+            <strong>Read Inside Out:</strong> Say what the smallest test reports, then what the next one out reports, and so on. If you cannot say what each piece reports, you cannot predict what the whole expression reports.
+        </p>
+
+        <p class="alert quoteBlue">
+            <strong>Critical Computing Connection &mdash; Cutoffs Are Choices:</strong> Spam filters, loan screens, and content moderation tools are at heart chains of comparisons with cutoffs. A person chose every cutoff, and the program applies it the same way every time. Being consistent is not the same as being right, which is why decisions need to be tested at their edges.
+        </p>
+    </body>
+</html>

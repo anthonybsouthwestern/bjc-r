@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <script type="text/javascript" src="/bjc-r/llab/loader.js"></script>
+        <title>Lab 3: Boundaries, Order, and Repeating Until</title>
+    </head>
+    <body>
+        <h2>Boundaries, Order, and Repeating Until</h2>
+        <p>
+            A decision that works for typical inputs can still fail at its edges, and a loop that repeats until something is true depends on what is already true when it starts. Three habits help: test at the boundaries, put overlapping checks in the right order, and set up state before a loop begins.
+        </p>
+
+        <h3>1. Test at the Edges</h3>
+        <p>
+            Mistakes such as writing <em>greater than</em> when you meant <em>at least</em> are invisible for typical values and appear only at exactly the cutoff. Test <strong>boundary values</strong>: just below the cutoff, exactly at it, and just above it. Include inputs that should be rejected entirely, such as text where a number is expected.
+        </p>
+
+        <h3>2. Order Matters When Ranges Overlap</h3>
+        <p>
+            Suppose a rule sorts distances into <em>near</em>, <em>medium</em>, and <em>far</em>. Every near distance is also a medium distance, so the two ranges overlap. If the broader check comes first, it catches everything, and the stricter branch never runs. When ranges overlap, check the strictest test first.
+        </p>
+        <ul>
+            <li>When the tests cannot overlap (less than, greater than, and equal to), order does not change the result.</li>
+            <li>Ask of every chain: <em>can a value satisfy more than one test? If so, which should win?</em></li>
+        </ul>
+
+        <h3>3. Repeat Until, and Keeping State Honest</h3>
+        <p>
+            A <code>repeat until</code> loop tests its condition <strong>before</strong> every pass, including the first. Three consequences follow:
+        </p>
+        <ul>
+            <li>A value left over from an earlier run can make the condition true before the loop starts, so set up what the loop depends on first.</li>
+            <li>The loop can end before the work for the final pass has been done, so some work may need to happen after the loop.</li>
+            <li>A counter should count only what you mean to count; input that is rejected should not raise it.</li>
+        </ul>
+
+        <div class="forYou">
+            <ol>
+                <li>
+                    <strong>Plan your tests first:</strong> Before building a decision, list the inputs you would use to test it, including the boundaries and at least one input that should be rejected.
+                </li>
+                <li>
+                    <strong>Build one decision at a time:</strong> Finish and test each reporter before using it inside the game loop.
+                </li>
+                <li>
+                    <strong>Play to break it:</strong> Run the finished game with unusual inputs, and note which part of your program handled each one.
+                </li>
+            </ol>
+        </div>
+
+        <p class="alert quoteGreen">
+            <strong>Test the Cutoff Itself:</strong> If a rule changes at 100, the most informative tests are 99, 100, and 101. If your tests all sit comfortably inside a range, they cannot tell you whether the edge is in the right place.
+        </p>
+
+        <p class="alert quoteBlue">
+            <strong>Critical Computing Connection &mdash; Never Trust the Input:</strong> Programs that accept input from people must expect the unexpected: an empty entry, text instead of a number, a value far out of range. Many real reliability and security failures begin with an input a developer assumed would never arrive.
+        </p>
+    </body>
+</html>
