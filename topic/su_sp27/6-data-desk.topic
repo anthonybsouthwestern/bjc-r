@@ -1,0 +1,20 @@
+title: Lab 6: Data Desk
+
+{
+
+h2: Big Ideas
+big-idea: Build general-purpose blocks from a specification, and test them with lists whose answers you can check by hand
+big-idea: Combine small blocks to answer new questions, and read summaries critically
+
+h2: Activities
+learning-goal: Predict the result of a summary on test lists, including one with a tie and one with only negative numbers.
+learning-goal: Build a general block that takes a list of numbers and reports a total, and another that reports the largest value.
+learning-goal: Trace a loop on a failing test before changing the code.
+learning-goal: Combine blocks to find which row holds a largest value, and explain what ties and missing records do to a summary.
+
+heading: General Blocks and Test Lists
+  resource: General Blocks and Test Lists [/bjc-r/cur/su_sp27/desk-1-general-blocks-and-tests.html]
+
+heading: Reading Summaries Critically
+  resource: Reading Summaries Critically [/bjc-r/cur/su_sp27/desk-2-reading-summaries.html]
+}
