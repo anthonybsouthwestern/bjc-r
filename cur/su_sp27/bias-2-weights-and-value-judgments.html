@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <script type="text/javascript" src="/bjc-r/llab/loader.js"></script>
+        <title>Lab 7: Weights Are Value Judgments</title>
+    </head>
+    <body>
+        <h2>Weights Are Value Judgments</h2>
+        <p>
+            When you change a weight or a cutoff, you do not make a rule more accurate. You change what it rewards. This page is about how to read those changes responsibly.
+        </p>
+
+        <h3>1. Every Weight Says What Matters</h3>
+        <p>
+            Giving one feature a large weight says the program values it, and giving another feature a small weight says the program values it less. No math decides these numbers. People decide them, and different people with different goals choose differently. Because a cutoff sets who is just in and just out, even its exact wording, such as <em>at least</em> versus <em>more than</em>, can change one person's outcome.
+        </p>
+
+        <h3>2. Moving the Gap Is Not Fixing It</h3>
+        <p>
+            Changing weights can shrink a gap between groups, remove it, or even reverse it. That shows that the weights matter, but it does not show that any setting is fair. Fairness depends on what the program is trying to do, what the features actually measure, and who bears the cost when the rule is wrong. Those are questions for the people affected as well as for the people who built the rule.
+        </p>
+
+        <h3>3. Limits of a Small Example</h3>
+        <ul>
+            <li>A table of eight rows can illustrate how a rule works, but it cannot prove how a rule behaves on real people.</li>
+            <li>Before using a rule on real people, an auditor would want far more data, an explanation of how each feature was measured, and a way for people to question a decision.</li>
+            <li>Writing down who chose the weights, and why, makes a rule easier to question.</li>
+        </ul>
+
+        <div class="forYou">
+            <ol>
+                <li>
+                    <strong>Predict first:</strong> Before you change a weight, say which applicants you expect to gain or lose.
+                </li>
+                <li>
+                    <strong>Report both groups:</strong> After every change, look at the rates for both groups, not only the one you were trying to help.
+                </li>
+                <li>
+                    <strong>Explain your choice:</strong> Be ready to tell a person who was rejected why the rule treats them as it does.
+                </li>
+            </ol>
+        </div>
+
+        <p class="alert quoteGreen">
+            <strong>Say What a Change Does, Not What It Proves:</strong> Report that a new setting shifted the rates, and by how much. Avoid claiming it made the rule fair unless you can say what fair means for this program.
+        </p>
+
+        <p class="alert quoteBlue">
+            <strong>Critical Computing Connection &mdash; Who Decides?</strong> Weights are often set by the people who build a system, while the people it affects have no say. Asking who chose a rule, and who can challenge it, is part of judging whether it is just.
+        </p>
+    </body>
+</html>
