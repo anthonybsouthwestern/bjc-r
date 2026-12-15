@@ -16,6 +16,10 @@
             Mistakes such as writing <em>greater than</em> when you meant <em>at least</em> are invisible for typical values and appear only at exactly the cutoff. Test <strong>boundary values</strong>: just below the cutoff, exactly at it, and just above it. Include inputs that should be rejected entirely, such as text where a number is expected.
         </p>
 
+        <p>
+            Remainder tests have edges too. The <code>mod</code> reporter always reports a value from 0 up to one less than the number you divide by, so <code>n mod 5</code> can only be 0, 1, 2, 3, or 4. A test such as <code>n mod 5 = 0</code> is true for every multiple of 5, so check a multiple (10), the number just before it (9), and the number just after it (11). Because <code>n mod 2 = 0</code> is true for every even number, including 0, try 0 as well as typical values.
+        </p>
+
         <h3>2. Order Matters When Ranges Overlap</h3>
         <p>
             Suppose a rule sorts distances into <em>near</em>, <em>medium</em>, and <em>far</em>. Every near distance is also a medium distance, so the two ranges overlap. If the broader check comes first, it catches everything, and the stricter branch never runs. When ranges overlap, check the strictest test first.
