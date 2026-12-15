@@ -7,7 +7,7 @@ big-idea: Use Boolean tests and branches so a program makes different decisions 
 big-idea: Package decisions as custom reporters and predicates, and test them at their boundaries
 
 h2: Activities
-learning-goal: Evaluate compound Boolean expressions made of comparisons, and, or, and not, working from the inside out.
+learning-goal: Evaluate compound Boolean expressions made of comparisons, mod, and, or, and not, working from the inside out.
 learning-goal: Build a multi-branch reporter with if else and report, and explain when the order of tests matters.
 learning-goal: Build a predicate for a range of valid inputs and design boundary tests for it.
 learning-goal: Use a repeat until loop with a counter and input checking, and explain what is true when the loop ends.
