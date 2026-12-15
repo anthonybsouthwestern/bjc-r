@@ -1,0 +1,20 @@
+title: Lab 5: Data Explorer
+
+{
+
+h2: Big Ideas
+big-idea: Represent a table as a list of lists, and read a value by picking a row and then a column
+big-idea: Summarize and filter data with loops, script variables, and small reusable blocks
+
+h2: Activities
+learning-goal: Use item twice to read a value from a table, and explain which item picks the row.
+learning-goal: Use for each with a script variable to compute a count, a sum, and an average, tracing the accumulator after each pass.
+learning-goal: Filter a table into a new list, test the filter at its cutoff, and combine it with other blocks.
+learning-goal: Write named-column reporters so scripts say what a column means instead of a number.
+
+heading: Tables and Accumulators
+  resource: Tables, Loops, and Accumulators [/bjc-r/cur/su_sp27/data-1-tables-and-loops.html]
+
+heading: Filtering and Naming Columns
+  resource: Filtering and Naming Columns [/bjc-r/cur/su_sp27/data-2-filtering-and-named-columns.html]
+}
