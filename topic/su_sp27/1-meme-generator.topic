@@ -3,18 +3,18 @@ title: Lab 1: Interactive Meme Generator
 {
 
 h2: Big Ideas
-big-idea: Coordinate Stage backgrounds and sprites using events (green flag, clicks, broadcasts, and keys)
-big-idea: Combine custom list reporters and randomness to build a top-text / bottom-text meme generator
+big-idea: Use events and broadcasts so one click updates several sprites, and use variables to store text and counts
+big-idea: Combine randomness and loops to generate a new layout each time, and package repeated steps as a custom block
 
 h2: Activities
-learning-goal: Trigger scripts using green-flag, Stage-click, broadcast, and keyboard events.
-learning-goal: Edit custom reporter blocks that select random items from curated lists.
-learning-goal: Manage Stage background templates, reset controls, and documented test cases.
+learning-goal: Trigger scripts with green-flag, Stage-click, broadcast, and key events, keeping each event as its own script.
+learning-goal: Use variables to hold caption text and a running count, distinguishing set from change.
+learning-goal: Use pick random inside a repeat loop to stamp different layouts, then build a first reusable custom block.
+learning-goal: Test which parts of a program a key locks in and which stay random, documenting observations in comments.
 
-heading: How the Meme Generator Works
-  resource: Events, Stage Templates, and Caption Sprites [/bjc-r/cur/su_sp27/meme-1-explore.html]
+heading: Events and Variables
+  resource: Events and Variables: One Click, Many Updates [/bjc-r/cur/su_sp27/meme-1-explore.html]
 
-heading: Designing & Testing Curated Generators
-  resource: Separating Data from Logic & Testing Pairings [/bjc-r/cur/su_sp27/meme-2-customize.html]
-
+heading: Randomness, Loops, and Blocks
+  resource: Randomness, Loops, and Your First Block [/bjc-r/cur/su_sp27/meme-2-customize.html]
 }
