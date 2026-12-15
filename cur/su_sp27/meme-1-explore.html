@@ -3,37 +3,54 @@
     <head>
         <meta charset="utf-8">
         <script type="text/javascript" src="/bjc-r/llab/loader.js"></script>
-        <title>Lab 1: Events, Stage Templates, and Caption Sprites</title>
+        <title>Lab 1: Events and Variables: One Click, Many Updates</title>
     </head>
     <body>
-        <h2>Events, Stage Templates, and Caption Sprites</h2>
+        <h2>Events and Variables: One Click, Many Updates</h2>
         <p>
-            Classic internet memes pair a full-frame reaction image with punchy <strong>top text</strong> (the setup) and <strong>bottom text</strong> (the twist). In Snap<em>!</em>, building this kind of interactive generator relies on three core programming ideas working together: <strong>event-driven coordination</strong>, <strong>lists</strong>, and <strong>randomness</strong>.
+            Classic internet memes pair a full-frame image with <strong>top text</strong> (the setup) and <strong>bottom text</strong> (the twist). Today you will build a meme generator in Snap<em>!</em> where a single click on the Stage changes the background, the captions, and a layout of stickers all at once. Two ideas make that possible: <strong>broadcasts</strong> and <strong>variables</strong>.
         </p>
+
+        <h3>1. Broadcasts: Sending a Message, Not Giving Orders</h3>
+        <p>
+            In Lab 0, each event hat block (a green flag, a click, a key press) started its own script. A <strong>broadcast</strong> lets one script <em>send a message</em> without knowing who will respond. Any script that begins with a matching &ldquo;when I receive&rdquo; hat block listens for that message and runs on its own.
+        </p>
+        <ul>
+            <li><strong>The sender</strong> only announces that something happened. It never mentions the sprites that react.</li>
+            <li><strong>Each receiver</strong> decides for itself what to do. A caption sprite moves and speaks; a sticker sprite draws.</li>
+            <li><strong>Adding a new receiver</strong> never requires editing the sender. This is why programs built from events are easy to extend.</li>
+        </ul>
+
+        <h3>2. Variables: Named Boxes That Remember</h3>
+        <p>
+            A <strong>variable</strong> is a named box that holds one value until something changes it. Two blocks do most of the work: <code>set</code> puts a specific value in the box, and <code>change</code> adds to whatever is already there. A caption variable holds text that several sprites can read; a counter variable holds a number that grows each time something happens.
+        </p>
+        <ul>
+            <li><code>set</code> gives a variable a <em>known starting value</em>, such as 0 for a counter.</li>
+            <li><code>change</code> updates the value <em>relative to what it was</em>.</li>
+            <li>A variable's <strong>watcher</strong> (the checkbox beside it in the Variables palette) shows its current value on the Stage while the program runs.</li>
+        </ul>
 
         <div class="forYou">
             <ol>
                 <li>
-                    <strong>Open the starter project in class:</strong> Go to Snap<em>!</em> (<a href="https://snap.berkeley.edu/run" target="_blank">snap.berkeley.edu/run</a>) and log in. Download the Lab 1 starter <code>U1L1-MemeGenerator.xml</code> file from today's Moodle assignment and drag it onto your Snap<em>!</em> window.
+                    <strong>Open Snap<em>!</em> and load today's starter project:</strong> Go to <a href="https://snap.berkeley.edu/run" target="_blank">snap.berkeley.edu/run</a>, log in, and drag the starter <code>.xml</code> file onto your Snap<em>!</em> window.
                 </li>
                 <li>
-                    <strong>Predict before you click:</strong> Read the starter scripts on the <strong>Stage</strong> and on the caption sprites in the Sprite Corral (bottom-right). Predict how a single click on the Stage updates both the background image and two separate text bubbles at once.
+                    <strong>Predict before you click:</strong> Read the starter scripts on the <strong>Stage</strong> and on the caption sprites in the Sprite Corral. Predict what one click on the Stage will change, and what it will leave alone.
                 </li>
                 <li>
-                    <strong>Run and observe:</strong> Click the <strong>green flag</strong>, then click directly on the <strong>Stage</strong> several times to verify how events trigger changes across the project.
-                </li>
-                <li>
-                    <strong>Explore combinatorial randomness:</strong> In the green <strong>Operators</strong> palette, click the two custom text reporters several times. Notice how selecting one item at random from a list of <em>M</em> setups and one item at random from a list of <em>N</em> punchlines produces <em>M</em> &times; <em>N</em> possible combinations (for example, 4 &times; 4 = 16 starter memes, or 5 &times; 5 = 25 once expanded).
+                    <strong>Run and observe:</strong> Click the <strong>green flag</strong>, then click the <strong>Stage</strong> several times. Follow the instructions in the workspace comments.
                 </li>
             </ol>
         </div>
 
         <p class="alert quoteGreen">
-            <strong>Stage vs. Sprites in Snap<em>!</em>:</strong> The <strong>Stage</strong> is your full <code>480 &times; 360</code> background canvas—it holds <em>Backgrounds</em> instead of sprite costumes and cannot move with Motion blocks. Sprites sit in front of the Stage and display speech bubbles at specific (<em>x</em>, <em>y</em>) coordinates.
+            <strong>Why This Design Works:</strong> The Stage&rsquo;s click script is short because it does not do everything itself. It changes its own background and sends one message; every other sprite handles its own part when the message arrives.
         </p>
 
         <p class="alert quoteBlue">
-            When you ask a generative AI tool to "write a funny meme," it often produces generic, middle-of-the-road jokes averaged from millions of internet posts. 
+            <strong>Tip &mdash; Keep Scripts Separate:</strong> Each event (green flag, click, receiving a message) gets its own hat block and its own script. Never snap one event&rsquo;s script onto another&rsquo;s. Separate scripts make it easy to see which moment in time each one belongs to.
         </p>
     </body>
 </html>
