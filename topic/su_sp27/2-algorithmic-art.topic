@@ -1,0 +1,20 @@
+title: Lab 2: Algorithmic Art
+
+{
+
+h2: Big Ideas
+big-idea: Use a sprite's position, heading, and pen to draw, and use loops and the Rule of 360 to build regular shapes
+big-idea: Package repeated steps as custom blocks with inputs, and nest a shape-drawing block inside a loop to build patterns
+
+h2: Activities
+learning-goal: Predict where a turtle finishes and which way it faces after a sequence of move and turn blocks inside a repeat loop.
+learning-goal: Apply the Rule of 360 to compute turn angles for regular polygons instead of typing them in.
+learning-goal: Build a custom block with inputs, using one input to compute another value (the turn angle).
+learning-goal: Nest a custom block in a second loop, count the total number of moves, and explain why the pattern closes.
+
+heading: Turtle Geometry and Loops
+  resource: Turtle Geometry, Loops, and the Rule of 360 [/bjc-r/cur/su_sp27/art-1-repetition-and-angles.html]
+
+heading: Inputs and Nested Patterns
+  resource: Abstraction, Inputs, and Nested Patterns [/bjc-r/cur/su_sp27/art-2-abstraction-and-patterns.html]
+}
