@@ -1,0 +1,20 @@
+title: Lab 3: Decisions
+
+{
+
+h2: Big Ideas
+big-idea: Use Boolean tests and branches so a program makes different decisions for different inputs
+big-idea: Package decisions as custom reporters and predicates, and test them at their boundaries
+
+h2: Activities
+learning-goal: Evaluate compound Boolean expressions made of comparisons, and, or, and not, working from the inside out.
+learning-goal: Build a multi-branch reporter with if else and report, and explain when the order of tests matters.
+learning-goal: Build a predicate for a range of valid inputs and design boundary tests for it.
+learning-goal: Use a repeat until loop with a counter and input checking, and explain what is true when the loop ends.
+
+heading: Booleans and Branches
+  resource: Booleans and Branches [/bjc-r/cur/su_sp27/decisions-1-booleans-and-branches.html]
+
+heading: Boundaries, Order, and Loops
+  resource: Boundaries, Order, and Repeating Until [/bjc-r/cur/su_sp27/decisions-2-boundaries-and-loops.html]
+}
