@@ -1,0 +1,20 @@
+title: Extra Credit: Bits and Pixels
+
+{
+
+h2: Big Ideas
+big-idea: Numbers, characters, and pictures are all stored as patterns of bits, and the rule for reading them gives them meaning
+big-idea: Compression trades size against effort and, sometimes, detail
+
+h2: Activities
+learning-goal: Convert numbers to and from binary and check the conversions with round trips.
+learning-goal: Explain that letters and emoji are numbers and why shared standards such as Unicode matter.
+learning-goal: Draw a picture from a grid of bits using nested loops.
+learning-goal: Apply run-length encoding, compare sizes, and distinguish lossless from lossy compression.
+
+heading: Bits, Binary, and Characters
+  resource: Bits, Binary, and Characters [/bjc-r/cur/su_sp27/bits-1-binary-and-characters.html]
+
+heading: Pixels and Compression
+  resource: Pixels and Compression [/bjc-r/cur/su_sp27/bits-2-pixels-and-compression.html]
+}
