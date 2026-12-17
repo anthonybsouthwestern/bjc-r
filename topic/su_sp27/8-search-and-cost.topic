@@ -1,0 +1,21 @@
+title: Lab 8: How Fast Is Fast?
+
+{
+
+h2: Big Ideas
+big-idea: Count comparisons to measure an algorithm's cost, independent of how fast the computer is
+big-idea: Linear and binary search differ in how their cost grows with list size, and binary search requires sorted data
+
+h2: Activities
+learning-goal: Build a linear search and a binary search, each with a comparison counter, and test them on cases with known answers.
+learning-goal: Trace a binary search by hand and explain why it halves the remaining items on each look.
+learning-goal: Compare how each search's cost grows from 16 to 256 to 4096 items and predict costs for larger lists.
+learning-goal: Use the cost of sorting to decide when sorting before searching is worth it.
+learning-goal: Build a running total and a largest-item finder with an accumulator, and explain where each one starts and why.
+
+heading: Searching and Counting
+  resource: Searching Lists and Counting Steps [/bjc-r/cur/su_sp27/search-1-searching-lists.html]
+
+heading: Growth and Sorting
+  resource: Growth and the Cost of Sorting [/bjc-r/cur/su_sp27/search-2-growth-and-sorting.html]
+}
