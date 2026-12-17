@@ -1,0 +1,20 @@
+title: Lab 6: Algorithmic Bias Audit
+
+{
+
+h2: Big Ideas
+big-idea: A scoring rule that never reads a sensitive attribute can still treat groups differently through proxy variables
+big-idea: Weights and cutoffs are value judgments, and an audit compares outcomes between groups
+
+h2: Activities
+learning-goal: Build a weighted-sum scoring rule and a yes/no decision from its score, using weights stored in variables.
+learning-goal: Audit a rule by comparing group admit rates, and explain why rates, not counts, are compared.
+learning-goal: Identify a proxy variable by comparing group averages, and use that to explain a gap.
+learning-goal: Explain how changing weights and cutoffs shifts outcomes without proving that any setting is fair.
+
+heading: Rules and Proxies
+  resource: Scoring Rules and Proxy Variables [/bjc-r/cur/su_sp27/bias-1-scoring-rules-and-proxies.html]
+
+heading: Weights and Value Judgments
+  resource: Weights Are Value Judgments [/bjc-r/cur/su_sp27/bias-2-weights-and-value-judgments.html]
+}
