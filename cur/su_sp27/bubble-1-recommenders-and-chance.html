@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <script type="text/javascript" src="/bjc-r/llab/loader.js"></script>
+        <title>Lab 7: Recommenders, Chance, and Models</title>
+    </head>
+    <body>
+        <h2>Recommenders, Chance, and Models</h2>
+        <p>
+            Most feeds, playlists, and video queues are chosen for you by a <strong>recommender</strong>: a program that decides what to show next. A common worry is the <strong>filter bubble</strong>, where a feed shows you more and more of what you already agree with, and less of anything different. In this lab you build a small simulation of a feed to test how much that could matter, while keeping in mind that a simulation is a simplified model and not the real thing.
+        </p>
+
+        <h3>1. A Model Keeps Some Details and Drops Others</h3>
+        <p>
+            A <strong>model</strong> is a simplified version of reality. Here, each person is reduced to one number, their opinion, and each day they see one item. That leaves out friends, search, and choice, so it cannot predict real behavior. It can still show how one design decision, such as how strongly a feed favors similar items, changes the outcome.
+        </p>
+
+        <h3>2. Parameters</h3>
+        <p>
+            A <strong>parameter</strong> is a number that controls how a model behaves, such as the number of people, the number of days, or how often the feed shows something similar to what a person already thinks. Keeping parameters in variables, set in one place, lets you change the situation and run the model again without rewriting any rules.
+        </p>
+
+        <h3>3. Chance as a Rule</h3>
+        <p>
+            To make an event happen with a chosen probability, pick a random whole number from 1 to 100 and compare it with a percentage. If the percentage is 30, the event happens about 30 times in 100. Two details matter. The comparison must treat the edges correctly, so that 0 percent never happens and 100 percent always happens. And &ldquo;about 30 in 100&rdquo; is not &ldquo;exactly 30 in 100&rdquo;: over a short run the results wobble around the expected number, and only over many repetitions do they settle near it.
+        </p>
+
+        <div class="forYou">
+            <ol>
+                <li>
+                    <strong>Open Snap<em>!</em> and load today's starter project:</strong> Go to <a href="https://snap.berkeley.edu/run" target="_blank">snap.berkeley.edu/run</a>, log in, and drag the starter <code>.xml</code> file onto your Snap<em>!</em> window.
+                </li>
+                <li>
+                    <strong>Predict, then watch:</strong> Say what you expect to happen before you run the model, and compare it with what you see.
+                </li>
+                <li>
+                    <strong>Test the chance rule first:</strong> Before you use a chance rule inside the model, check it at 0 percent, at 100 percent, and over many repetitions.
+                </li>
+            </ol>
+        </div>
+
+        <p class="alert quoteGreen">
+            <strong>Random Does Not Mean Unpredictable in Every Way:</strong> A single random result is hard to predict, but the pattern over many results is not. Learning to tell whether you are asking about one outcome or the typical outcome is the heart of simulation.
+        </p>
+
+        <p class="alert quoteBlue">
+            <strong>Critical Computing Connection &mdash; Models Are Not Predictions:</strong> A model's output depends on its assumptions and parameters. Decision makers sometimes treat a single number from a model as a forecast, so it matters to ask where that number came from.
+        </p>
+    </body>
+</html>
