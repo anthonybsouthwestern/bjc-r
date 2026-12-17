@@ -14,6 +14,6 @@ learning-goal: Inspect a custom block, use Pen stamping and costumes, and docume
 heading: Touring the Snap<em>!</em> Studio
   resource: Snap! Navigation, Coordinates, and Sequence [/bjc-r/cur/su_sp27/hunt-1-workspace.html]
 
-heading: Blocks, Costumes, and Pen
-  resource: Block Snapping, Costumes, and Pen Basics [/bjc-r/cur/su_sp27/hunt-2-blocks-comments.html]
+heading: Blocks, Costumes, Pen, and Variables
+  resource: Block Snapping, Costumes, Pen Basics, and Variables [/bjc-r/cur/su_sp27/hunt-2-blocks-comments.html]
 }
