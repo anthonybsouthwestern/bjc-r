@@ -1,0 +1,20 @@
+title: Lab 7: Filter Bubble Simulation
+
+{
+
+h2: Big Ideas
+big-idea: A simulation uses chance and parameters to imitate a situation, and one run of a random model is only one example
+big-idea: A design choice in a recommender, such as how strongly it favors similar items, can change what people see and how their views spread
+
+h2: Activities
+learning-goal: Build and test a chance rule from a random number, including its edge cases.
+learning-goal: Use clones with their own state and shared variables to simulate many people.
+learning-goal: Use parameters to change a model, and run repeated trials to compute an average outcome.
+learning-goal: Describe the assumptions a model makes and what its results can and cannot claim.
+
+heading: Recommenders, Chance, and Models
+  resource: Recommenders, Chance, and Models [/bjc-r/cur/su_sp27/bubble-1-recommenders-and-chance.html]
+
+heading: Clones and Repeated Trials
+  resource: Clones, Shared State, and Repeated Trials [/bjc-r/cur/su_sp27/bubble-2-clones-and-trials.html]
+}
