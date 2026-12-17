@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <script type="text/javascript" src="/bjc-r/llab/loader.js"></script>
+        <title>Lab 9: From Numbers to Pixels</title>
+    </head>
+    <body>
+        <h2>From Numbers to Pixels</h2>
+        <p>
+            A chart is a program that turns numbers into positions on a screen. Every bar, line, and dot you have ever seen in a chart was placed by a calculation, and the choices behind that calculation shape what a reader believes. In this lab you will draw charts with the pen and see how those choices work.
+        </p>
+
+        <h3>1. The Stage Is a Coordinate Grid</h3>
+        <p>
+            The Stage is 480 pixels wide and 360 pixels tall, with the point (0, 0) in the center. A sprite with its pen down draws a line wherever it moves, so a bar is just a thick line from a baseline up to a height. Because the pen is controlled by blocks, a program can draw a chart from a table of numbers instead of you drawing each bar by hand.
+        </p>
+
+        <h3>2. Scaling</h3>
+        <p>
+            Data values and screen positions use different ranges. Monthly pounds of recycling might run from 400 to 500, while the chart area runs from -140 to 120 on the Stage. <strong>Scaling</strong> converts a value from one range to the other. The key idea: work out how far along the first range the value is, as a fraction, and then go the same fraction of the way along the second range. A value halfway through the data range lands halfway through the screen range.
+        </p>
+        <ul>
+            <li>The range you choose for the data axis decides how tall every bar is.</li>
+            <li>The same data drawn with two different ranges produces two very different-looking charts.</li>
+            <li>Writing scaling as one reusable block means every chart you draw uses the same, tested calculation.</li>
+        </ul>
+
+        <h3>3. Position from the Index, Height from the Data</h3>
+        <p>
+            In a bar chart, each bar's horizontal position comes from its place in the table (first row, second row, and so on) and its height comes from the value in that row. Looping through the table's rows lets one script draw a chart with any number of bars.
+        </p>
+
+        <div class="forYou">
+            <ol>
+                <li>
+                    <strong>Open Snap<em>!</em> and load today's starter project:</strong> Go to <a href="https://snap.berkeley.edu/run" target="_blank">snap.berkeley.edu/run</a>, log in, and drag the starter <code>.xml</code> file onto your Snap<em>!</em> window.
+                </li>
+                <li>
+                    <strong>Compare before you build:</strong> Look at the two charts provided on the Stage and decide what is different about them.
+                </li>
+                <li>
+                    <strong>Test scaling with easy numbers:</strong> Check that the lowest value lands at the baseline and the highest value lands at the top before you draw a full chart.
+                </li>
+            </ol>
+        </div>
+
+        <p class="alert quoteGreen">
+            <strong>A Chart Is a Set of Decisions:</strong> Where the axis starts, where it ends, and how wide the bars are all come from choices someone made, even when a chart is drawn automatically.
+        </p>
+
+        <p class="alert quoteBlue">
+            <strong>Critical Computing Connection &mdash; Charts Persuade:</strong> People tend to trust a chart more than a paragraph. That makes the person who draws the chart responsible for how it will be read, not just for whether each number is correct.
+        </p>
+    </body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <script type="text/javascript" src="/bjc-r/llab/loader.js"></script>
+        <title>Lab 9: Key Events and Honest Axes</title>
+    </head>
+    <body>
+        <h2>Key Events and Honest Axes</h2>
+        <p>
+            Once a program can draw a chart from data, you can make it interactive and use it to compare different ways of telling the same story.
+        </p>
+
+        <h3>1. Key Events Make a Dashboard</h3>
+        <p>
+            A <strong>dashboard</strong> shows several views of data and lets the viewer switch between them. In Snap<em>!</em>, a key event script waits for one key and then runs. Giving each key its own separate script means every view stays independent, and a view can be changed without breaking the others.
+        </p>
+
+        <h3>2. What a Bar Means</h3>
+        <p>
+            In a bar chart, readers judge value by how long each bar is. That works only if every bar starts at the same zero baseline, because then a bar twice as tall means a value twice as large. If the axis starts higher than zero, the bars no longer compare in the way they appear to. A small difference can look enormous.
+        </p>
+        <ul>
+            <li>You can measure the effect: divide the height of one bar above the baseline by the height of another.</li>
+            <li>Labeling the axis helps, but readers still react to bar length first.</li>
+            <li>Some charts, such as line charts of temperature, can start above zero fairly, because they show position and change rather than the length of a bar. The chart still has to say where it starts.</li>
+        </ul>
+
+        <h3>3. Making the Axis Fit the Data</h3>
+        <p>
+            Instead of typing the top of the axis by hand, a program can look at the data and use its largest value. Then the chart still fits when the data changes. A zero baseline with an automatic top keeps the bars honest and the chart readable.
+        </p>
+
+        <div class="forYou">
+            <ol>
+                <li>
+                    <strong>Measure the exaggeration:</strong> Compare how many times taller one bar looks with how many times larger its value really is.
+                </li>
+                <li>
+                    <strong>Write headlines to match the chart:</strong> Check that a headline would still be true if the reader had never seen the axis labels.
+                </li>
+                <li>
+                    <strong>Write down your rules:</strong> After you see how a chart can mislead, state the rules you would follow when drawing one.
+                </li>
+            </ol>
+        </div>
+
+        <p class="alert quoteGreen">
+            <strong>True Numbers Can Still Mislead:</strong> Every bar in a misleading chart can be exactly correct. What misleads is how the chart makes the differences feel.
+        </p>
+
+        <p class="alert quoteBlue">
+            <strong>Critical Computing Connection &mdash; Who Chooses the Axis?</strong> News stories, advertisements, and reports often come with a chart, and whoever drew it chose where the axis starts. Asking what the axis shows, and what it leaves out, is a basic skill of reading data.
+        </p>
+    </body>
+</html>

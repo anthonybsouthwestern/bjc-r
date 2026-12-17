@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <script type="text/javascript" src="/bjc-r/llab/loader.js"></script>
+        <title>Extra Credit: Pixels and Compression</title>
+    </head>
+    <body>
+        <h2>Pixels and Compression</h2>
+        <p>
+            A digital picture is a grid of tiny squares called <strong>pixels</strong>, and each pixel is stored as a number. This page connects those numbers to how pictures are drawn and how files are made smaller.
+        </p>
+
+        <h3>1. A Picture Is a Grid of Numbers</h3>
+        <p>
+            The simplest picture uses one bit per pixel: 1 for dark and 0 for blank. An 8 by 8 picture is 64 bits, or 8 bytes. To draw it, a program goes through the rows from top to bottom and, inside each row, through the columns from left to right, and draws a square whenever it finds a 1. Photographs work the same way, but each pixel uses many bits to store its color.
+        </p>
+
+        <h3>2. Compression</h3>
+        <p>
+            <strong>Compression</strong> stores the same information in fewer bits. One simple method, <strong>run-length encoding</strong>, replaces a long run of the same bit with a count: instead of 00000000, store &ldquo;eight 0s.&rdquo; It works well when a picture has long runs and poorly when the bits keep changing. A repeating pattern such as 01010101 has no runs to take advantage of, and the counts can take <em>more</em> space than the original.
+        </p>
+        <ul>
+            <li><strong>Lossless</strong> compression lets you get back exactly the original, bit for bit.</li>
+            <li><strong>Lossy</strong> compression throws away some detail to save more space, and the original cannot be recovered.</li>
+            <li>No single compression method makes every file smaller.</li>
+        </ul>
+
+        <div class="forYou">
+            <ol>
+                <li>
+                    <strong>Predict the size first:</strong> Look at a picture and guess whether it has long runs before you measure it.
+                </li>
+                <li>
+                    <strong>Count the cost of the counts:</strong> The numbers that describe the runs take bits too, so include them when you compare sizes.
+                </li>
+                <li>
+                    <strong>Ask what was lost:</strong> For any shrunken file, decide whether the original can be recovered, and whether that matters.
+                </li>
+            </ol>
+        </div>
+
+        <p class="alert quoteGreen">
+            <strong>Smaller Is Not Always Better:</strong> A compression method that saves space on one kind of data can make another kind larger.
+        </p>
+
+        <p class="alert quoteBlue">
+            <strong>Critical Computing Connection &mdash; Pictures Are Only Numbers:</strong> Because an image is just numbers, those numbers can be changed, and a changed picture can look just as real as an untouched one. This is why deciding whether an image can be trusted is becoming harder.
+        </p>
+    </body>
+</html>

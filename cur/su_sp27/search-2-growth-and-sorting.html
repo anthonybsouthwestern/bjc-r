@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <script type="text/javascript" src="/bjc-r/llab/loader.js"></script>
+        <title>Lab 8: Growth and the Cost of Sorting</title>
+    </head>
+    <body>
+        <h2>Growth and the Cost of Sorting</h2>
+        <p>
+            Knowing how an algorithm's cost <em>grows</em> as the data gets bigger tells you more than knowing its cost on one list. This page is about reading growth, and about the hidden cost of getting data into the order a faster algorithm needs.
+        </p>
+
+        <h3>1. How Cost Grows with Size</h3>
+        <p>
+            A linear search needs about one comparison per item in the worst case, so a list 16 times longer costs about 16 times as much. A binary search throws away half the list with every look, so a list that is twice as long needs only <strong>one more</strong> look. A list 16 times longer needs only four more looks. Tables of costs for lists of growing size make the pattern clear.
+        </p>
+        <ul>
+            <li>Linear search: cost grows in step with the list's length.</li>
+            <li>Binary search: cost grows by a small, fixed amount each time the list doubles.</li>
+            <li>For small lists the two are close. For very large lists the gap becomes enormous.</li>
+        </ul>
+
+        <p>
+            Some questions cannot be answered without looking at every item. To find the <strong>largest</strong> number in an unsorted list, a program must compare against every item, so a list of 16 takes 15 comparisons and a list of 4096 takes 4095. If the list is already sorted, the largest number is simply the last item.
+        </p>
+
+        <h3>2. Sorting Has a Cost Too</h3>
+        <p>
+            Binary search only works on a sorted list, and putting a list in order takes work. A simple way to sort compares each item with many others, so doubling the size of the list makes the sorting work grow by about <strong>four times</strong>, not two. That growth is much faster than for searching.
+        </p>
+
+        <h3>3. When Does It Pay Off?</h3>
+        <p>
+            Sorting is a one-time cost, and each later search saves some comparisons. To decide whether sorting is worth it, divide the sorting cost by the savings per search. If you will search the list only once, a sort is rarely worth it. If you will search it thousands of times, the sorting cost is spread across all of them.
+        </p>
+
+        <div class="forYou">
+            <ol>
+                <li>
+                    <strong>Predict before you measure:</strong> Say what the cost should be for the next list size, then run it and compare.
+                </li>
+                <li>
+                    <strong>Look at the ratios:</strong> Compare how much the cost grew when the size grew, not just the raw numbers.
+                </li>
+                <li>
+                    <strong>Use the numbers to decide:</strong> Say how many searches it would take before an up-front cost pays for itself.
+                </li>
+            </ol>
+        </div>
+
+        <p class="alert quoteGreen">
+            <strong>Growth Beats Speed:</strong> A faster computer shrinks every cost by the same factor. A better algorithm changes how the cost grows, and that matters far more once the data is large.
+        </p>
+
+        <p class="alert quoteBlue">
+            <strong>Critical Computing Connection &mdash; Who Pays the Up-Front Cost?</strong> Organizing data in advance makes later lookups cheap, but someone has to do that work and keep it up to date. When organizations choose what to organize and what to leave unsorted, they also choose whose searches are fast.
+        </p>
+    </body>
+</html>

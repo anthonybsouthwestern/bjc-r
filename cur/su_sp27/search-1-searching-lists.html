@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <script type="text/javascript" src="/bjc-r/llab/loader.js"></script>
+        <title>Lab 8: How Fast Is Fast? Searching Lists</title>
+    </head>
+    <body>
+        <h2>Searching Lists and Counting Steps</h2>
+        <p>
+            Two programs can give exactly the same answers and still differ enormously in how much work they do. When a list holds 16 items the difference is invisible, but when it holds millions, it decides whether a program responds instantly or never finishes. In this lab you will measure that difference by counting steps instead of timing a stopwatch.
+        </p>
+
+        <h3>Search Is Everywhere</h3>
+        <p>
+            Almost everything a computer does for you starts with finding something in a very large collection.
+        </p>
+        <ul>
+            <li>Google has said it handles more than 5 trillion searches a year.</li>
+            <li>Git, a tool programmers use to track changes, has a command that uses binary search to find which change introduced a bug: it asks about a change halfway through the history, then halves the range again.</li>
+            <li>Databases keep their records in sorted index structures so that finding one record among a billion takes only a few steps. These structures are close relatives of binary search.</li>
+        </ul>
+        <p>
+            None of these could work if every search had to check every item. The question this lab asks is how fast &ldquo;fast&rdquo; really is, and what it costs to get there.
+        </p>
+
+        <h3>1. Searching a List</h3>
+        <p>
+            A <strong>search</strong> takes a target and a list and reports the position where the target sits, or a value such as 0 when it is not there. Every search has to <em>compare</em> the target with items in the list. The number of comparisons is a good measure of how much work the search does, and unlike a stopwatch it does not depend on how fast your computer is.
+        </p>
+
+        <h3>2. Linear Search</h3>
+        <p>
+            <strong>Linear search</strong> starts at the first item and checks each item in order until it finds the target or runs out of items. It works on any list, in any order. In the best case the target is first and it takes one comparison. In the worst case the target is last or not there at all, and it takes one comparison for every item in the list.
+        </p>
+
+        <h3>3. Binary Search</h3>
+        <p>
+            If a list is <strong>sorted</strong>, you can do much better, the way you do when you look up a word in a dictionary or play a higher-or-lower guessing game. <strong>Binary search</strong> looks at the middle item. If it is the target, the search is done. If the target is smaller, everything after the middle can be thrown away; if the target is larger, everything before it can be. Each look cuts the remaining items roughly in half.
+        </p>
+        <ul>
+            <li>The list <strong>must</strong> be in order. On an unsorted list, the decision about which half to throw away can be wrong, and the search can miss a target that is there.</li>
+            <li>After each look, the middle item has already been checked, so the next range starts just beside it, not at it.</li>
+            <li>Keep track of the low and high ends of the range still in play. When the low end passes the high end, nothing is left to search.</li>
+        </ul>
+
+        <h3>4. Running Totals and Largest Items</h3>
+        <p>
+            Many list tasks need an answer built up one item at a time. An <strong>accumulator</strong> is a variable that holds the answer so far while a loop visits each item. To add up a list, the answer so far starts at 0, because adding 0 changes nothing, and each item is added to it. To find the largest item, the answer so far cannot start at 0: a list of only negative numbers would then report 0, a value that is not in the list. Start with the first item instead, then replace the answer whenever a later item is bigger.
+        </p>
+        <p class="alert quoteBlue">
+            <strong>Tip:</strong> Ask where an accumulator should start, and test it on a list of all negative numbers. If the starting value is not safe for every list, the block will eventually report a wrong answer.
+        </p>
+
+        <div class="forYou">
+            <ol>
+                <li>
+                    <strong>Open Snap<em>!</em> and load today's starter project:</strong> Go to <a href="https://snap.berkeley.edu/run" target="_blank">snap.berkeley.edu/run</a>, log in, and drag the starter <code>.xml</code> file onto your Snap<em>!</em> window.
+                </li>
+                <li>
+                    <strong>Play first, code second:</strong> Notice what you do when you play a higher-or-lower guessing game. That strategy is the algorithm you will write.
+                </li>
+                <li>
+                    <strong>Trace by hand:</strong> Before you build a search, work through one search on paper and write down the range after each look.
+                </li>
+            </ol>
+        </div>
+
+        <p class="alert quoteGreen">
+            <strong>Count the Steps, Not the Seconds:</strong> Counting comparisons gives the same answer on every computer and every run. That makes it possible to compare two algorithms fairly.
+        </p>
+
+        <p class="alert quoteBlue">
+            <strong>Critical Computing Connection &mdash; Lookups at Scale:</strong> Every time a search engine, a map, or a phone's contacts app finds one record among millions, it relies on data that was organized in advance to make searching cheap. Someone chose how to organize it, and that choice decides what is fast and what is slow.
+        </p>
+    </body>
+</html>
