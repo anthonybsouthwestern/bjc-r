@@ -8,7 +8,7 @@ big-idea: Distinguish top-to-bottom command sequences, separate event hat blocks
 
 h2: Activities
 learning-goal: Create a Snap<em>!</em> cloud account and identify the Stage, Sprite Corral, Palettes, and Scripting Area.
-learning-goal: Snap command and reporter blocks across Motion, Looks, Pen, Control, Operators, and Variables.
+learning-goal: Snap command and reporter blocks across Motion, Looks, Pen, Control, and Operators.
 learning-goal: Inspect a custom block, use Pen stamping and costumes, and document reasoning in workspace comments.
 
 heading: Touring the Snap<em>!</em> Studio
