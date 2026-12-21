@@ -9,7 +9,7 @@ big-idea: Combine randomness and loops to generate a new layout each time, and p
 h2: Activities
 learning-goal: Trigger scripts with green-flag, Stage-click, broadcast, and key events, keeping each event as its own script.
 learning-goal: Use variables to hold caption text and a running count, distinguishing set from change.
-learning-goal: Use pick random inside a repeat loop to stamp different layouts, then build a first reusable custom block.
+learning-goal: Use pick random inside a repeat loop to generate sticker layouts, then create your own reusable custom block.
 learning-goal: Test which parts of a program a key locks in and which stay random, documenting observations in comments.
 
 heading: Events and Variables
