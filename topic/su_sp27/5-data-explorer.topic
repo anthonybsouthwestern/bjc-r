@@ -8,8 +8,8 @@ big-idea: Summarize and filter data with loops, script variables, and small reus
 
 h2: Activities
 learning-goal: Use item twice to read a value from a table, and explain which item picks the row.
-learning-goal: Use for each with a script variable to compute a count, a sum, and an average, tracing the accumulator after each pass.
-learning-goal: Filter a table into a new list, test the filter at its cutoff, and combine it with other blocks.
+learning-goal: Use for each with a script variable to trace a count and sum, then compute an average by reusing reporters.
+learning-goal: Filter a table into a new list, test the filter at its cutoff and on repeated calls, and combine filters with summary reporters.
 learning-goal: Write named-column reporters so scripts say what a column means instead of a number.
 
 heading: Tables and Accumulators
