@@ -8,17 +8,17 @@
     <body>
         <h2>Weights Are Value Judgments</h2>
         <p>
-            When you change a weight or a cutoff, you do not make a rule more accurate. You change what it rewards. This page is about how to read those changes responsibly.
+            When you change a weight or a cutoff, you change what the rule rewards or who qualifies. Without an independent measure of success, you cannot tell whether the change improves accuracy. This page is about how to read those changes responsibly.
         </p>
 
         <h3>1. Every Weight Says What Matters</h3>
         <p>
-            Giving one feature a large weight says the program values it, and giving another feature a small weight says the program values it less. No math decides these numbers. People decide them, and different people with different goals choose differently. Because a cutoff sets who is just in and just out, even its exact wording, such as <em>at least</em> versus <em>more than</em>, can change one person's outcome.
+            Weights control how strongly each unit of a feature affects the score; the feature's units and range matter too. Weights can be chosen directly or estimated from data using mathematical methods, but people still choose the goals, data, and criteria used to evaluate the rule. Because a cutoff sets who is just in and just out, even its exact wording, such as <em>at least</em> versus <em>more than</em>, can change one person's outcome.
         </p>
 
         <h3>2. Moving the Gap Is Not Fixing It</h3>
         <p>
-            Changing weights can shrink a gap between groups, remove it, or even reverse it. That shows that the weights matter, but it does not show that any setting is fair. Fairness depends on what the program is trying to do, what the features actually measure, and who bears the cost when the rule is wrong. Those are questions for the people affected as well as for the people who built the rule.
+            Changing weights can shrink a gap between groups, remove it, or even reverse it. Change one setting at a time so you can see its effect. Removing a feature can also lower the scale of the scores, which changes the meaning of the cutoff. A rule that rejects everyone has equal admit rates, but that alone does not make it a good scholarship rule. That shows that the weights matter, but it does not show that any setting is fair. Fairness depends on what the program is trying to do, what the features actually measure, and who bears the cost when the rule is wrong. Those are questions for the people affected as well as for the people who built the rule.
         </p>
 
         <h3>3. Limits of a Small Example</h3>
@@ -31,7 +31,7 @@
         <div class="forYou">
             <ol>
                 <li>
-                    <strong>Predict first:</strong> Before you change a weight, say which applicants you expect to gain or lose.
+                    <strong>Predict first:</strong> Before changing a weight or cutoff, predict who might gain or lose. Change one setting, run the green-flag initialization, and record the setting and both groups' rates.
                 </li>
                 <li>
                     <strong>Report both groups:</strong> After every change, look at the rates for both groups, not only the one you were trying to help.
