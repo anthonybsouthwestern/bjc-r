@@ -13,17 +13,17 @@
 
         <h3>1. A Scoring Rule Is a Weighted Sum</h3>
         <p>
-            A simple scoring rule multiplies each feature of a person by a number called a <strong>weight</strong>, adds the results, and compares the total with a <strong>cutoff</strong>. A feature with a larger weight moves the score more. Both the weights and the cutoff are decisions made by people, and changing either one changes who passes.
+            A simple scoring rule multiplies each feature of a person by a number called a <strong>weight</strong>, adds the results, and compares the total with a <strong>cutoff</strong>. A larger positive weight gives a one-unit increase in that feature more influence. Features may have different units and ranges, so compare their actual contributions to the score. Both weights and cutoffs reflect decisions about what matters; changing them can change who passes.
         </p>
 
         <h3>2. Proxy Variables</h3>
         <p>
-            A rule can leave a sensitive attribute, such as a person's group, out of its calculation entirely and still depend on it. A <strong>proxy variable</strong> is a feature that is closely tied to the attribute you left out, so it carries much of the same information. In real data, features such as neighborhood, school attended, or a past record can act as proxies, because the way people live and are treated is not evenly spread across groups.
+            A rule can leave a sensitive attribute, such as a person's group, out of its calculation entirely and still produce different outcomes for different groups. A <strong>proxy variable</strong> is a feature associated with an attribute you left out, so it can carry information about that attribute without identifying it perfectly. In real data, features such as neighborhood, school attended, or a past record can act as proxies, because the way people live and are treated is not evenly spread across groups.
         </p>
 
         <h3>3. Auditing Outcomes</h3>
         <p>
-            To <strong>audit</strong> a rule, measure what it does to each group instead of reading its code and trusting it. Compare <em>rates</em>, such as the share of each group that is admitted, not raw counts, because groups can differ in size. Then look for the feature that explains the gap, and check whether it differs between groups.
+            To <strong>audit</strong> a rule, measure what it does to each group instead of reading its code and trusting it. Compare <em>rates</em>, such as the share of each group that is admitted, not raw counts, because groups can differ in size. Then investigate which features or combinations of features might explain the gap. A difference in averages is a clue, not by itself proof of the cause. For this rule, examine the contribution of each feature to the scores.
         </p>
 
         <div class="forYou">
@@ -35,13 +35,13 @@
                     <strong>Predict before you measure:</strong> Say which group you expect to be admitted more often, and why, before you run your audit.
                 </li>
                 <li>
-                    <strong>Check by hand:</strong> Work out one or two scores yourself so you can tell whether your block is doing what you meant.
+                    <strong>Check by hand:</strong> Work out the scores of two applicants yourself so you can tell whether your block is doing what you meant. Compare all three terms.
                 </li>
             </ol>
         </div>
 
         <p class="alert quoteGreen">
-            <strong>Leaving It Out Is Not Enough:</strong> Removing a sensitive attribute from a rule does not guarantee the rule treats groups alike. Whether it does is a question about outcomes, which only an audit can answer.
+            <strong>Leaving It Out Is Not Enough:</strong> Removing a sensitive attribute from a rule does not guarantee the rule treats groups alike. An outcome audit helps reveal differences in how the rule treats groups; equal rates alone do not establish fairness.
         </p>
 
         <p class="alert quoteBlue">
