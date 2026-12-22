@@ -13,16 +13,16 @@
 
         <h3>1. Test at the Edges</h3>
         <p>
-            Mistakes such as writing <em>greater than</em> when you meant <em>at least</em> are invisible for typical values and appear only at exactly the cutoff. Test <strong>boundary values</strong>: just below the cutoff, exactly at it, and just above it. Include inputs that should be rejected entirely, such as text where a number is expected.
+            Mistakes such as writing <em>greater than</em> when you meant <em>at least</em> are invisible for typical values and appear only at exactly the cutoff. Test <strong>boundary values</strong>: just below the cutoff, exactly at it, and just above it. Include inputs that should be rejected entirely, such as text or a fractional number when a whole number is expected.
         </p>
 
         <p>
-            Remainder tests have edges too. The <code>mod</code> reporter always reports a value from 0 up to one less than the number you divide by, so <code>n mod 5</code> can only be 0, 1, 2, 3, or 4. A test such as <code>n mod 5 = 0</code> is true for every multiple of 5, so check a multiple (10), the number just before it (9), and the number just after it (11). Because <code>n mod 2 = 0</code> is true for every even number, including 0, try 0 as well as typical values.
+            Remainder tests have edges too. For whole-number inputs, <code>n mod 5</code> can only report 0, 1, 2, 3, or 4. A test such as <code>n mod 5 = 0</code> is true for every multiple of 5, so check a multiple (10), the number just before it (9), and the number just after it (11). Because <code>n mod 2 = 0</code> is true for every even number, including 0, try 0 as well as typical values.
         </p>
 
         <h3>2. Order Matters When Ranges Overlap</h3>
         <p>
-            Suppose a rule sorts distances into <em>near</em>, <em>medium</em>, and <em>far</em>. Every near distance is also a medium distance, so the two ranges overlap. If the broader check comes first, it catches everything, and the stricter branch never runs. When ranges overlap, check the strictest test first.
+            Suppose a rule sorts distances into <em>near</em>, <em>medium</em>, and <em>far</em>. A distance of 3 satisfies both a test for at most 5 and a test for at most 15. If the broader check comes first, it catches the values intended for the stricter branch, which never runs. Here, the stricter test should come first because the near category should win.
         </p>
         <ul>
             <li>When the tests cannot overlap (less than, greater than, and equal to), order does not change the result.</li>
@@ -31,11 +31,11 @@
 
         <h3>3. Repeat Until, and Keeping State Honest</h3>
         <p>
-            A <code>repeat until</code> loop tests its condition <strong>before</strong> every pass, including the first. Three consequences follow:
+            A <code>repeat until</code> loop tests its condition <strong>before</strong> every pass, including the first, and runs its body only while that condition is false. In the guessing game, it continues until the player enters the secret number. A correct first guess skips the body entirely. Three consequences follow:
         </p>
         <ul>
             <li>A value left over from an earlier run can make the condition true before the loop starts, so set up what the loop depends on first.</li>
-            <li>The loop can end before the work for the final pass has been done, so some work may need to happen after the loop.</li>
+            <li>When the condition becomes true, the body does not run again. Work that must happen on success may need to happen after the loop.</li>
             <li>A counter should count only what you mean to count; input that is rejected should not raise it.</li>
         </ul>
 
@@ -48,7 +48,7 @@
                     <strong>Build one decision at a time:</strong> Finish and test each reporter before using it inside the game loop.
                 </li>
                 <li>
-                    <strong>Play to break it:</strong> Run the finished game with unusual inputs, and note which part of your program handled each one.
+                    <strong>Play to break it:</strong> Run the game with a known secret and unusual inputs, and note which part of your program handled each one. Restore the random secret afterward.
                 </li>
             </ol>
         </div>
