@@ -17,12 +17,12 @@
         </p>
         <ul>
             <li>Make something an input when its value <em>changes from one use to the next</em>, such as how big a shape is.</li>
-            <li>Leave something inside the block when it <em>never changes</em>, such as the fact that a shape closes with a full circle of turning.</li>
+            <li>Leave something inside the block when it <em>never changes</em>, such as the 360 degrees in one full rotation.</li>
         </ul>
 
         <h3>2. Inputs Can Carry the Math</h3>
         <p>
-            The Rule of 360 means a shape-drawing block does not need a separate input for the turn angle. The number of sides already determines it: 360 divided by the number of sides. Computing a value from an input, instead of asking for it, keeps the block simple to use and makes it hard to give inconsistent values that would leave a shape open.
+            The Rule of 360 means a shape-drawing block does not need a separate input for the turn angle. The number of sides already determines it: 360 divided by the number of sides. Computing a value from an input, instead of asking for it, keeps the block simple to use and avoids giving the block a turn angle that does not match the number of sides. Use a whole number of sides of at least 3 and a positive side length small enough for the drawing to fit on the Stage.
         </p>
         <ul>
             <li>With few sides, the turns are big and the shape has sharp corners.</li>
@@ -35,26 +35,26 @@
         </p>
         <ul>
             <li>Each regular polygon drawn by your shape block ends where it started and facing the same way, so the next copy can begin right away with no repositioning.</li>
-            <li>Dividing 360 by the number of copies spaces their starting directions evenly around a full circle and returns the turtle to its original heading.</li>
+            <li>Dividing 360 by the number of copies spaces their starting directions evenly around a full circle and returns the turtle to its original heading. Use a positive whole number of copies.</li>
             <li>Changing the pen color a little after each copy shows the order the shapes were drawn.</li>
         </ul>
 
         <div class="forYou">
             <ol>
                 <li>
-                    <strong>Read before you build:</strong> Right-click the block already in the starter project and choose <strong>edit...</strong> to see how its steps use an input. Click <strong>Cancel</strong> when finished.
+                    <strong>Read before you build:</strong> Right-click <code>draw square</code> in the Pen palette and choose <strong>edit...</strong> to see how its steps use the size input. Click <strong>Cancel</strong> when finished.
                 </li>
                 <li>
                     <strong>Build the shape block first:</strong> Follow the workspace comments to make a block with inputs, then test it with a few small and large values before using it anywhere else.
                 </li>
                 <li>
-                    <strong>Then nest:</strong> Place your working block inside a second loop to build a pattern, and describe in a comment why the pattern closes.
+                    <strong>Then nest:</strong> Place your working block inside a second loop to build a pattern. Predict, test, and explain what happens when you change one value at a time, following the workspace comments.
                 </li>
             </ol>
         </div>
 
         <p class="alert quoteGreen">
-            <strong>Test the Extremes:</strong> A block that works for one value can fail at the edges. Try the smallest sensible input and an unusually large one, and ask what each should draw before you run it. Surprises tell you where your assumptions about the block are wrong.
+            <strong>Test the Extremes:</strong> A block that works for one value can fail at the edges. Try the smallest sensible number of sides (3) and a larger number of sides with a small side length. Predict what each should draw before you run it. Surprises tell you where your assumptions about the block are wrong.
         </p>
 
         <p class="alert quoteBlue">
