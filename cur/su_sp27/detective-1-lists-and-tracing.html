@@ -17,19 +17,21 @@
         </p>
         <ul>
             <li><code>item (n) of (list)</code> reports the item in position <em>n</em>.</li>
-            <li><code>length of (list)</code> reports how many items the list holds, which is also the last valid position.</li>
+            <li><code>length of (list)</code> reports how many items the list holds. For a nonempty list, this is also the last valid position.</li>
             <li>Asking for a position that does not exist does not make Snap<em>!</em> stop; it simply reports an empty value, which can quietly cause problems later.</li>
         </ul>
 
         <h3>2. Parallel Lists</h3>
         <p>
-            Sometimes two lists describe the same things: a list of questions and a list of answers, for example. They are <strong>parallel</strong> when position <em>n</em> in one list belongs with position <em>n</em> in the other. Nothing in Snap<em>!</em> keeps them matched; only the position does. If one list gets longer than the other, or you read them with different positions, the pairs slip out of alignment.
+            Sometimes two lists describe the same things: a list of questions and a list of answers, for example. They are <strong>parallel</strong> when position <em>n</em> in one list belongs with position <em>n</em> in the other. Nothing in Snap<em>!</em> keeps them matched; only the position does. If one list gets longer than the other, some items may have no partner. Inserting or removing an item in the middle of just one list, or reading the two lists with different positions, can pair the wrong items.
         </p>
 
         <h3>3. State and Tracing</h3>
         <p>
-            A variable is <strong>state</strong>: a value that survives from one block, one pass of a loop, and even one run of the program to the next. To trace a program, play computer. For each pass through a loop, write down the value of every variable at the start of the pass, which blocks run, and what changes. A trace table makes mistakes visible that running the program once can hide.
+            Variables hold <strong>state</strong>: values that can change as a program runs. A global variable such as <code>score</code> can keep its value from one pass or run to the next unless a block changes it. The <code>index</code> variable tells the quiz which position in the lists it is currently using. To trace a program, play computer. For each pass through the loop, record the index at the start, which question is asked, which answer is checked, and the score after the pass. A trace table makes mistakes visible that running the program once can hide.
         </p>
+
+        <p>Trace format: pass | index | question asked | answer checked against | score after pass</p>
 
         <div class="forYou">
             <ol>
@@ -40,7 +42,7 @@
                     <strong>Predict before you click:</strong> Look at the list blocks in the starter project, work out what each should report, and then click each to check.
                 </li>
                 <li>
-                    <strong>Trace before you run:</strong> Read the starter script and follow the workspace comments to trace it on paper or in a comment before you run it.
+                    <strong>Trace before you run:</strong> Read the starter script and follow the workspace comments to trace it in a comment before you run it. Use the supplied test inputs to predict the score after each pass.
                 </li>
             </ol>
         </div>
@@ -50,7 +52,7 @@
         </p>
 
         <p class="alert quoteBlue">
-            <strong>Critical Computing Connection &mdash; Plausible Is Not Correct:</strong> Code that looks professional can still be wrong, and an AI assistant has no way to notice when it is. Tracing is how you find out what code actually does, rather than what it appears to do.
+            <strong>Critical Computing Connection &mdash; Plausible Is Not Correct:</strong> Code that looks professional can still be wrong, and an AI assistant's confidence is not evidence that its code works correctly. Tracing is how you find out what code actually does, rather than what it appears to do.
         </p>
     </body>
 </html>
