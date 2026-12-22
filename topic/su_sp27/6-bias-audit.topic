@@ -9,8 +9,8 @@ big-idea: Weights and cutoffs are value judgments, and an audit compares outcome
 h2: Activities
 learning-goal: Build a weighted-sum scoring rule and a yes/no decision from its score, using weights stored in variables.
 learning-goal: Audit a rule by comparing group admit rates, and explain why rates, not counts, are compared.
-learning-goal: Identify a proxy variable by comparing group averages, and use that to explain a gap.
-learning-goal: Explain how changing weights and cutoffs shifts outcomes without proving that any setting is fair.
+learning-goal: Investigate a possible proxy variable by comparing group averages, and explain how it contributes to a gap in this example.
+learning-goal: Test changes to weights and cutoffs one at a time, and explain why equal rates alone do not prove fairness.
 
 heading: Rules and Proxies
   resource: Scoring Rules and Proxy Variables [/bjc-r/cur/su_sp27/bias-1-scoring-rules-and-proxies.html]
