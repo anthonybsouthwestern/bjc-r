@@ -16,7 +16,7 @@
             <li><strong>Reproduce it:</strong> Run the program the same way twice. A bug you can repeat is a bug you can study.</li>
             <li><strong>Write down the symptom:</strong> Describe exactly what you saw and what you expected.</li>
             <li><strong>Trace to the cause:</strong> Follow the values by hand until you find the first place they differ from what you expected.</li>
-            <li><strong>Change one thing, then retest:</strong> If you change two things at once, you cannot tell which change mattered.</li>
+            <li><strong>Change one thing, then retest:</strong> Predict what the change will do, then test it. Changing several things at once makes it harder to tell which change mattered.</li>
         </ol>
 
         <h3>2. Where Bugs in Loops Usually Hide</h3>
@@ -33,7 +33,7 @@
         </p>
         <ul>
             <li>Test the checker with a matching value, a non-matching value, and an unusual value, such as a position that does not exist.</li>
-            <li>Ask whether the checker is <em>fair</em>. A comparison that demands an exact match may reject answers a person would accept.</li>
+            <li>Ask whether the checker is <em>fair</em>. Snap!'s equality block ignores differences in capitalization but may reject other differences in wording or spacing. A checker can reject an answer a person would accept, or accept one it should reject.</li>
         </ul>
 
         <div class="forYou">
@@ -42,7 +42,7 @@
                     <strong>Collect symptoms first:</strong> Run the program twice before changing anything, and list everything that looks wrong.
                 </li>
                 <li>
-                    <strong>Fix one cause at a time:</strong> After each change, run the program again twice. Note which symptom disappeared.
+                    <strong>Fix one cause at a time:</strong> After each change, retest the program and note which symptom changed. Repeating the same run is particularly important when investigating whether state carries over between runs.
                 </li>
                 <li>
                     <strong>Then build and test the checker:</strong> Follow the workspace comments to make a predicate and test it at its edges.
@@ -51,11 +51,11 @@
         </div>
 
         <p class="alert quoteGreen">
-            <strong>Test Twice in a Row:</strong> A program that works on its first run and misbehaves on its second almost always carries a value over from the earlier run. Running twice costs seconds and catches a whole family of mistakes.
+            <strong>Test Twice in a Row:</strong> A value carried over from an earlier run is one possible reason a program behaves differently on its second run. Testing twice with the same inputs can uncover these mistakes.
         </p>
 
         <p class="alert quoteBlue">
-            <strong>Critical Computing Connection &mdash; Who Decides What Counts as Correct?</strong> Every automatic grader, from a quiz script to a plagiarism checker, encodes someone's idea of a right answer. When that idea is narrow, such as an exact spelling, correct answers can be marked wrong, and the cost falls on the person being graded.
+            <strong>Critical Computing Connection &mdash; Who Decides What Counts as Correct?</strong> Automated grading and assessment systems use rules or learned patterns to judge responses. When their criteria are narrow, such as requiring a particular wording, acceptable answers can be marked wrong, and the cost falls on the person being graded.
         </p>
     </body>
 </html>
