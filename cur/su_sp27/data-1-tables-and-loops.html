@@ -18,26 +18,26 @@
         <ul>
             <li><code>item (2) of (table)</code> reports an entire row, which is itself a list.</li>
             <li><code>item (3) of (item (2) of (table))</code> reports the third value of the second row.</li>
-            <li>Every row must keep its values in the same order; column 3 means the same thing in every row.</li>
+            <li>For the reporters you will build, every row must have the same layout; column 3 means the same thing in every row and contains a number.</li>
             <li><code>length of (table)</code> counts rows, not individual values.</li>
         </ul>
 
         <h3>2. Visiting Every Row with For Each</h3>
         <p>
-            <code>for each (item) in (list)</code> runs its blocks once for every item, with the orange variable holding the current item. You do not manage a position counter yourself, so there is no starting position to get wrong. You can rename the orange variable to something that says what each item is, such as <em>row</em>.
+            <code>for each (item) in (list)</code> runs its blocks once for every item, with the orange variable holding the current item. You do not manage a position counter yourself, so there is no starting position to get wrong. Click the orange variable name to rename it to something that says what each item is, such as <em>row</em>. Drag a copy of that orange variable into an input slot when you want the current row; do not type its name as text.
         </p>
 
         <h3>3. Script Variables and the Accumulator Pattern</h3>
         <p>
-            A <strong>script variable</strong> exists only while one block runs, and a fresh one is made each time the block is called. Unlike a global variable, it cannot carry a leftover value from an earlier run. Many summaries follow the same three steps:
+            A <strong>script variable</strong> belongs to the script that declares it rather than the whole project. In this lab, declare it inside your custom reporter so each call has its own variable. Explicitly set it to its starting value every time the reporter runs. A global variable is shared: unless you reset it, it can retain a value from earlier calls. Many summaries follow the same three steps:
         </p>
         <ol>
-            <li>Set a script variable to a starting value before the loop.</li>
+            <li>Use the Variables palette: drag in <code>script variables</code>, click its orange name to rename it, then use <code>set</code> to give it a starting value before the loop.</li>
             <li>Update it once per item inside the loop.</li>
             <li>Report it after the loop, when every item has been visited.</li>
         </ol>
         <p>
-            A <strong>sum</strong> starts at 0 and adds each value. An <strong>average</strong> is the sum divided by how many items were added, so a good block for the average calls the blocks for the sum and the count instead of repeating their loops.
+            A <strong>sum</strong> starts at 0 and adds each value. An <strong>average</strong> is the sum divided by how many items were added, so a good block for the average calls the blocks for the sum and the count instead of repeating their loops. Our average reporter assumes at least one row. The average is meals per record, not total meals per truck or per day.
         </p>
 
         <div class="forYou">
@@ -49,7 +49,7 @@
                     <strong>Predict before you click:</strong> Work out what each table expression should report, then click to check.
                 </li>
                 <li>
-                    <strong>Trace a loop by hand:</strong> For the first few passes, write down the value of the accumulator after each row.
+                    <strong>Trace a loop by hand:</strong> For the first few passes, write down the value of the accumulator after each row. In a reporter, use <code>report</code> from the Control palette after the loop; it ends the reporter and returns a value.
                 </li>
             </ol>
         </div>
