@@ -22,17 +22,17 @@
             <li>Report the new list after the loop.</li>
         </ol>
         <p>
-            Because the result is a table with the same layout as the original, any block that accepts a table accepts a filtered table too. Building blocks that take a table as an input is what lets them be combined.
+            Because the result has the same row layout as the original, our count and total reporters can accept the filtered table too. Our average reporter can accept it if at least one row remains. These reporters work with the expected column layout and numeric meals values, not arbitrary tables. Taking the table as an input lets blocks be combined.
         </p>
 
         <h3>2. The Cutoff Is a Decision</h3>
         <p>
-            Whether a rule uses <em>at least</em> or <em>more than</em> decides which rows on the boundary are kept. Test a filter at its cutoff: the row that sits exactly on the cutoff is the one that shows whether you got the edge right. Also create the new list inside the block, not outside it. A list made once and added to on every call keeps growing, and each call would report old rows along with new ones.
+            Whether a rule uses <em>at least</em> or <em>more than</em> decides which rows on the boundary are kept. Test a filter at its cutoff: the row that sits exactly on the cutoff is the one that shows whether you got the edge right. Use a script variable for the result and set it to a new empty list inside the reporter, before the loop. The variable is local; the initialization is what ensures the result starts empty on every call. A single list created once, then added to on each call without resetting it, keeps growing.
         </p>
 
         <h3>3. Naming Columns</h3>
         <p>
-            A script that says <em>item 3 of the row</em> forces every reader to remember what column 3 means. A small block that reports one column under a descriptive name makes scripts read like plain language, and it puts the column number in exactly one place. If the table is reordered later, you change that one block instead of every script that touched the column.
+            A script that says <em>item 3 of the row</em> forces every reader to remember what column 3 means. A small block that reports one column under a descriptive name makes scripts read like plain language, and it puts the column number in exactly one place. If the table is reordered later, you change that one reporter instead of each script that uses it. This works only for the scripts that call the named-column reporter.
         </p>
 
         <div class="forYou">
@@ -44,7 +44,7 @@
                     <strong>Test at the cutoff:</strong> Change the rule slightly, such as from <em>at least</em> to <em>more than</em>, and find the one row that changes.
                 </li>
                 <li>
-                    <strong>Replace numbers with names:</strong> Follow the workspace comments, then run your earlier tests again. If the results do not change, the refactoring worked.
+                    <strong>Replace numbers with names:</strong> Follow the workspace comments, then run your earlier tests again. If the results do not change, the refactoring preserves the behavior on these tests. Try a chain of filters in both orders, a different truck, a repeated call, and a truck not found in the table. For an empty result, test its count and total, not its average.
                 </li>
             </ol>
         </div>
