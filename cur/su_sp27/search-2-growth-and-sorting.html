@@ -13,7 +13,7 @@
 
         <h3>1. How Cost Grows with Size</h3>
         <p>
-            A linear search needs about one comparison per item in the worst case, so a list 16 times longer costs about 16 times as much. A binary search throws away half the list with every look, so a list that is twice as long needs only <strong>one more</strong> look. A list 16 times longer needs only four more looks. Tables of costs for lists of growing size make the pattern clear.
+            A linear search needs about one comparison per item in the worst case, so a list 16 times longer costs about 16 times as much. A binary search discards about half the remaining list with every unsuccessful look. For our worst-case tests, a list that is twice as long needs only <strong>one more</strong> look; a list 16 times longer needs only four more looks. Tables of costs for lists of growing size make the pattern clear.
         </p>
         <ul>
             <li>Linear search: cost grows in step with the list's length.</li>
@@ -22,17 +22,17 @@
         </ul>
 
         <p>
-            Some questions cannot be answered without looking at every item. To find the <strong>largest</strong> number in an unsorted list, a program must compare against every item, so a list of 16 takes 15 comparisons and a list of 4096 takes 4095. If the list is already sorted, the largest number is simply the last item.
+            Some questions cannot be answered without looking at every item. To find the <strong>largest</strong> number in an unsorted list, a program must examine every item, so a list of 16 takes 15 comparisons and a list of 4096 takes 4095. If the list is already sorted in increasing order, the largest number is simply the last item. A sum still needs to visit every item for a general list.
         </p>
 
         <h3>2. Sorting Has a Cost Too</h3>
         <p>
-            Binary search only works on a sorted list, and putting a list in order takes work. A simple way to sort compares each item with many others, so doubling the size of the list makes the sorting work grow by about <strong>four times</strong>, not two. That growth is much faster than for searching.
+            Binary search only works on a sorted list, and putting a list in order takes work. The provided sort uses selection sort: it repeatedly finds the smallest remaining item. For this particular algorithm the comparison count grows roughly as the square of the list length, so doubling the size makes the sorting work grow by about <strong>four times</strong>. Other sorting algorithms can be more efficient. You only need to measure the provided sort for one list of 16 items.
         </p>
 
         <h3>3. When Does It Pay Off?</h3>
         <p>
-            Sorting is a one-time cost, and each later search saves some comparisons. To decide whether sorting is worth it, divide the sorting cost by the savings per search. If you will search the list only once, a sort is rarely worth it. If you will search it thousands of times, the sorting cost is spread across all of them.
+            For a list that does not change, sorting is a one-time cost, and each later search may save comparisons. For repeated searches with the same per-search savings, divide the sorting cost by the savings per search. Sorting first is cheaper when the number of searches is greater than that break-even value. If you will search the list only once, a sort is rarely worth it. If you will search it thousands of times, the sorting cost is spread across all of them.
         </p>
 
         <div class="forYou">
@@ -50,7 +50,7 @@
         </div>
 
         <p class="alert quoteGreen">
-            <strong>Growth Beats Speed:</strong> A faster computer shrinks every cost by the same factor. A better algorithm changes how the cost grows, and that matters far more once the data is large.
+            <strong>Growth Beats Speed:</strong> A faster computer may reduce elapsed time, but it does not change the number of comparisons. A better algorithm changes how the cost grows, and that matters far more once the data is large.
         </p>
 
         <p class="alert quoteBlue">
