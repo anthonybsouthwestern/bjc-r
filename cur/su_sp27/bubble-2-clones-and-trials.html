@@ -13,27 +13,27 @@
 
         <h3>1. Clones</h3>
         <p>
-            A <strong>clone</strong> is a temporary copy of a sprite that runs its own scripts. Clones begin with <code>when I start as a clone</code>, listen for broadcasts like any sprite, and disappear with <code>remove this clone</code>. One sprite with a few scripts can therefore stand in for dozens of individuals.
+            A <strong>clone</strong> is a temporary copy of a sprite that runs its own scripts. Clones begin with <code>when I start as a clone</code>, listen for broadcasts like any sprite, and disappear with <code>remove this clone</code>. One sprite with a few scripts can therefore stand in for dozens of individuals. Here the original Person sprite is a hidden controller (status = parent); temporary copies (status = person) represent the individuals. Clones can also receive key events, so the probability-test script must run only on the original controller.
         </p>
 
         <h3>2. Each Clone's Own State and Shared State</h3>
         <ul>
             <li>A variable made <strong>for this sprite only</strong> gives each clone its own value, such as one person's opinion.</li>
             <li>A global variable is shared by every clone, so a change made by one clone is seen by all of them. That makes it useful for a running count across the whole group.</li>
-            <li>A list that every clone adds to at the end of a run is a way to collect everyone's result in one place.</li>
+            <li>A list that every clone adds to at the end of a run is a way to collect everyone's result in one place. Reset shared counts and lists before each trial so earlier results do not carry over.</li>
         </ul>
 
         <h3>3. Rounds and Broadcasts</h3>
         <p>
-            A simulation advances in <strong>rounds</strong>, such as days. A broadcast tells every clone to take its turn, and <code>broadcast and wait</code> holds the program until all of them have finished, so the next round starts from a complete picture.
+            A simulation advances in <strong>rounds</strong>, such as days. A broadcast tells every clone to take its turn, and <code>broadcast and wait</code> holds the program until all of them have finished, so the next round starts after every person has finished the previous round. The supplied controller also waits until all clones have finished setup before beginning day 1.
         </p>
 
         <h3>4. Repeated Trials</h3>
         <p>
-            Because each run uses random numbers, each run can end differently. One run is a single example, not a result. To learn what usually happens, run the simulation many times, record the outcome of each run, and summarize the outcomes, for example with an average. More trials make the average steadier, but it will not become identical every time you compute it.
+            Because each run uses random numbers, each run can end differently. One run is a single example, not a result. To learn what usually happens, run the simulation many times, record the outcome of each run, and summarize the outcomes, for example with an average. More independent trials generally make averages steadier, but they need not become identical. Wait for one trial or averaging reporter to finish before starting the next; they share the same simulation state.
         </p>
         <p>
-            Different results can change at different rates as a parameter grows. One measure may change steadily while another barely moves until the parameter becomes large. Testing several parameter values, not just two, is how you find such a pattern.
+            Different measures can change at different rates as a parameter grows. Exposure here is measured by the number of challenging items per person; opinion spread is the difference between the largest and smallest final opinion. The range does not tell you whether opinions form clusters or how polarized a population is. Testing several parameter values can reveal different patterns; ten-trial averages may not follow the expected ordering because of chance.
         </p>
 
         <div class="forYou">
