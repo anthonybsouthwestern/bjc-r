@@ -3,29 +3,29 @@
     <head>
         <meta charset="utf-8">
         <script type="text/javascript" src="/bjc-r/llab/loader.js"></script>
-        <title>Extra Credit: Bits, Binary, and Characters</title>
+        <title>Bits, Binary, and Characters</title>
     </head>
     <body>
         <h2>Bits, Binary, and Characters</h2>
         <p>
-            Everything stored on a computer is stored as numbers, and every number is stored as a pattern of <strong>bits</strong>, each one a 0 or a 1. This lab shows how numbers, letters, emoji, and pictures all become the same kind of data.
+            Digital data are represented as patterns of <strong>bits</strong>, each one a 0 or a 1. This lab shows how numbers, letters, emoji, and pictures all become the same kind of data.
         </p>
 
         <h3>1. Binary Numbers</h3>
         <p>
-            In everyday counting, each place is worth ten times the place to its right (ones, tens, hundreds). In <strong>binary</strong>, each place is worth <em>twice</em> the one to its right: 1, 2, 4, 8, 16, and so on. The binary number 00000101 means 4 + 1, which is 5. A group of 8 bits is called a <strong>byte</strong> and can hold 256 different values, from 0 to 255. Every extra bit doubles the number of values.
+            In everyday counting, each place is worth ten times the place to its right (ones, tens, hundreds). In <strong>binary</strong>, each place is worth <em>twice</em> the one to its right: 1, 2, 4, 8, 16, and so on. The binary number 00000101 means 4 + 1, which is 5. A group of 8 bits is called a <strong>byte</strong> and, interpreted as a nonnegative integer, can hold 256 different values, from 0 to 255. Every extra bit doubles the number of values.
         </p>
 
         <h3>2. Converting Between Forms</h3>
         <ul>
-            <li>To turn a number into bits, repeatedly find the remainder when dividing by 2, and then halve the number. The remainders, read from last to first, are the bits.</li>
+            <li>To turn a number into bits, repeatedly find the remainder when dividing by 2, then divide by 2 and round down to a whole number. The remainders, read from last to first, are the bits. For an eight-bit representation, do this eight times, even after reaching zero.</li>
             <li>To turn bits back into a number, start at 0 and, for each bit from left to right, double the total and add the bit.</li>
             <li>A good test of both conversions is a round trip: convert a number to bits and back, and check that you get the original.</li>
         </ul>
 
-        <h3>3. Characters Are Numbers</h3>
+        <h3>3. Characters and Numbers</h3>
         <p>
-            A computer stores a letter by agreeing on a number for it. <strong>Unicode</strong> is the shared list of numbers for letters, symbols, and emoji from many languages. The capital letter A is number 65. Emoji have much larger numbers, so they need more than 8 bits. For a message to look the same on every phone and computer, all of them must agree on which number means which character.
+            <strong>Unicode</strong> assigns numbers called code points to characters, including letters, symbols, and many emoji. The capital letter A has code point 65. The grinning face emoji has code point 128512, an integer that requires 17 bits in binary. The actual number of bits stored depends on the encoding used; some emoji are sequences of multiple code points. Shared standards let devices interpret the same characters, even when fonts or emoji artwork look different.
         </p>
 
         <div class="forYou">
@@ -37,7 +37,7 @@
                     <strong>Decode a picture by hand first:</strong> Shade a grid from rows of 0s and 1s before you write any code.
                 </li>
                 <li>
-                    <strong>Check conversions with round trips:</strong> A conversion that cannot be undone has a bug.
+                    <strong>Check conversions with round trips:</strong> If a conversion is intended to be reversible, check that you can recover the original. Also test each conversion against known examples; two mistakes can sometimes cancel each other in a round trip.
                 </li>
             </ol>
         </div>
