@@ -4,13 +4,13 @@ title: Lab 9: Data Dashboard
 
 h2: Big Ideas
 big-idea: A chart is a program that scales data values into screen positions, and the scaling choices shape what a reader believes
-big-idea: Honest axes keep a chart's visual comparisons equal to the data's real comparisons
+big-idea: A zero baseline preserves bar-height ratios; axis labels and scale choices matter for honest comparisons
 
 h2: Activities
 learning-goal: Build a scaling reporter and use it to draw a bar chart with the pen from a table of data.
-learning-goal: Use separate key event scripts to switch between views of the same data.
-learning-goal: Measure how a truncated axis exaggerates a difference and explain when an axis not starting at zero is fair.
-learning-goal: Write rules for drawing charts that do not mislead.
+learning-goal: Use separate key event scripts and a shared reset broadcast to switch cleanly between views of the same data.
+learning-goal: Calculate bar-height ratios for a zero and a truncated axis; distinguish apparent height from actual percent growth.
+learning-goal: Use the maximum of the data to set a zero-baseline axis, and explain rules for honest charts.
 
 heading: Pen Charts and Scaling
   resource: From Numbers to Pixels [/bjc-r/cur/su_sp27/dashboard-1-numbers-to-pixels.html]
