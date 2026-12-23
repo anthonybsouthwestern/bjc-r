@@ -8,8 +8,8 @@ big-idea: A design choice in a recommender, such as how strongly it favors simil
 
 h2: Activities
 learning-goal: Build and test a chance rule from a random number, including its edge cases.
-learning-goal: Use clones with their own state and shared variables to simulate many people.
-learning-goal: Use parameters to change a model, and run repeated trials to compute an average outcome.
+learning-goal: Use clones with their own state and shared variables to simulate many people; distinguish the original controller and its clones.
+learning-goal: Change one parameter at a time, run repeated trials, and compare average exposure and opinion spread.
 learning-goal: Describe the assumptions a model makes and what its results can and cannot claim.
 
 heading: Recommenders, Chance, and Models
