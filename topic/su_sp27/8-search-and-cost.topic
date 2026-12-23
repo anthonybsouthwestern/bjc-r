@@ -10,8 +10,8 @@ h2: Activities
 learning-goal: Build a linear search and a binary search, each with a comparison counter, and test them on cases with known answers.
 learning-goal: Trace a binary search by hand and explain why it halves the remaining items on each look.
 learning-goal: Compare how each search's cost grows from 16 to 256 to 4096 items and predict costs for larger lists.
-learning-goal: Use the cost of sorting to decide when sorting before searching is worth it.
-learning-goal: Build a running total and a largest-item finder with an accumulator, and explain where each one starts and why.
+learning-goal: Build your own sum of and max of reporters using accumulators, and explain why their starting values differ.
+learning-goal: Measure the cost of one provided sort and decide when sorting before repeated searches is worth it.
 
 heading: Searching and Counting
   resource: Searching Lists and Counting Steps [/bjc-r/cur/su_sp27/search-1-searching-lists.html]
