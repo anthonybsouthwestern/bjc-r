@@ -13,22 +13,22 @@
 
         <h3>1. Key Events Make a Dashboard</h3>
         <p>
-            A <strong>dashboard</strong> shows several views of data and lets the viewer switch between them. In Snap<em>!</em>, a key event script waits for one key and then runs. Giving each key its own separate script means every view stays independent, and a view can be changed without breaking the others.
+            A <strong>dashboard</strong> shows several views of data and lets the viewer switch between them. In Snap<em>!</em>, a key event script waits for one key and then runs. Give each key its own event script. The starter uses two Stage pictures and pen drawings on a separate layer. The provided <code>blank chart</code> broadcast clears the pen drawing and restores the blank Stage. Begin a numbered key script with <code>broadcast [blank chart] and wait</code>, so both reset operations finish before drawing begins. Wait for a view to finish before pressing another key.
         </p>
 
         <h3>2. What a Bar Means</h3>
         <p>
-            In a bar chart, readers judge value by how long each bar is. That works only if every bar starts at the same zero baseline, because then a bar twice as tall means a value twice as large. If the axis starts higher than zero, the bars no longer compare in the way they appear to. A small difference can look enormous.
+            In a bar chart, readers judge value by how long each bar is. For nonnegative data on a linear scale, a common zero baseline preserves ratios: a bar twice as tall means a value twice as large. If the axis starts higher than zero, the bars no longer compare in the way they appear to. A small difference can look enormous.
         </p>
         <ul>
-            <li>You can measure the effect: divide the height of one bar above the baseline by the height of another.</li>
-            <li>Labeling the axis helps, but readers still react to bar length first.</li>
-            <li>Some charts, such as line charts of temperature, can start above zero fairly, because they show position and change rather than the length of a bar. The chart still has to say where it starts.</li>
+            <li>The bar-height ratio is (last value minus axis minimum) divided by (first value minus axis minimum), provided the first bar has positive height. This is not a percentage increase in the measured data.</li>
+            <li>Label the axis endpoints and the measurement units. Labeling a truncated bar axis does not restore its misleading length ratios.</li>
+            <li>Position-based charts, such as line charts or dot plots of temperature, can use a nonzero baseline when the scale is clearly labeled and the range suits the question. Values far from zero do not by themselves justify truncating bars that encode magnitude by length.</li>
         </ul>
 
         <h3>3. Making the Axis Fit the Data</h3>
         <p>
-            Instead of typing the top of the axis by hand, a program can look at the data and use its largest value. Then the chart still fits when the data changes. A zero baseline with an automatic top keeps the bars honest and the chart readable.
+            Instead of typing the top of the axis by hand, a program can look at the data and use its largest value. For this fixed six-month table with nonnegative values and a positive maximum, the tallest bar then reaches the top. Editing a value in the table may change the maximum and the scale; compare charts on the same scale when their absolute magnitudes matter.
         </p>
 
         <div class="forYou">
@@ -37,7 +37,7 @@
                     <strong>Measure the exaggeration:</strong> Compare how many times taller one bar looks with how many times larger its value really is.
                 </li>
                 <li>
-                    <strong>Write headlines to match the chart:</strong> Check that a headline would still be true if the reader had never seen the axis labels.
+                    <strong>Write a headline to match the data:</strong> The same fair headline should apply to either chart because the data have not changed.
                 </li>
                 <li>
                     <strong>Write down your rules:</strong> After you see how a chart can mislead, state the rules you would follow when drawing one.
