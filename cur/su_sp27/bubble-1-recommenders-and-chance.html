@@ -13,7 +13,7 @@
 
         <h3>1. A Model Keeps Some Details and Drops Others</h3>
         <p>
-            A <strong>model</strong> is a simplified version of reality. Here, each person is reduced to one number, their opinion, and each day they see one item. That leaves out friends, search, and choice, so it cannot predict real behavior. It can still show how one design decision, such as how strongly a feed favors similar items, changes the outcome.
+            A <strong>model</strong> is a simplified version of reality. Here, each person is reduced to one number, their opinion, and each day they see one item. An item counts as a challenge if it differs from the current opinion by more than 30 points, measured before the opinion moves. That leaves out friends, search, and choice, so it cannot predict real behavior. It can still show how one design decision, such as how strongly a feed favors similar items, changes the outcome.
         </p>
 
         <h3>2. Parameters</h3>
@@ -23,7 +23,7 @@
 
         <h3>3. Chance as a Rule</h3>
         <p>
-            To make an event happen with a chosen probability, pick a random whole number from 1 to 100 and compare it with a percentage. If the percentage is 30, the event happens about 30 times in 100. Two details matter. The comparison must treat the edges correctly, so that 0 percent never happens and 100 percent always happens. And &ldquo;about 30 in 100&rdquo; is not &ldquo;exactly 30 in 100&rdquo;: over a short run the results wobble around the expected number, and only over many repetitions do they settle near it.
+            To make an event happen with a chosen probability, pick a random whole number from 1 to 100 and compare it with a percentage. Use a whole-number percentage from 0 to 100. If the percentage is 30, the event happens about 30 times in 100. Two details matter. The comparison must treat the edges correctly, so that 0 percent never happens and 100 percent always happens. And &ldquo;about 30 in 100&rdquo; is not &ldquo;exactly 30 in 100&rdquo;: over a short run the results wobble around the expected number, and the fraction of successes generally gets closer to the chosen probability as the number of independent repetitions increases.
         </p>
 
         <div class="forYou">
