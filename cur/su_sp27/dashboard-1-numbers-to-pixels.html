@@ -8,7 +8,7 @@
     <body>
         <h2>From Numbers to Pixels</h2>
         <p>
-            A chart is a program that turns numbers into positions on a screen. Every bar, line, and dot you have ever seen in a chart was placed by a calculation, and the choices behind that calculation shape what a reader believes. In this lab you will draw charts with the pen and see how those choices work.
+            A computer-drawn chart uses a program to turn numbers into positions on a screen. The choices behind that calculation shape what a reader believes. In this lab you will draw charts with the pen and see how those choices work.
         </p>
 
         <h3>1. The Stage Is a Coordinate Grid</h3>
@@ -18,7 +18,7 @@
 
         <h3>2. Scaling</h3>
         <p>
-            Data values and screen positions use different ranges. Monthly pounds of recycling might run from 400 to 500, while the chart area runs from -140 to 120 on the Stage. <strong>Scaling</strong> converts a value from one range to the other. The key idea: work out how far along the first range the value is, as a fraction, and then go the same fraction of the way along the second range. A value halfway through the data range lands halfway through the screen range.
+            Data values and screen positions use different ranges. Monthly pounds of recycling might run from 400 to 480, while the chart area runs from -140 to 120 on the Stage. <strong>Scaling</strong> converts a value from one range to the other. The key idea: work out how far along the first range the value is, as a fraction, and then go the same fraction of the way along the second range. A value halfway through the data range lands halfway through the screen range. Subtract the lower input bound before scaling. For this lab, the input upper bound must exceed the lower bound and the value must lie within the input range.
         </p>
         <ul>
             <li>The range you choose for the data axis decides how tall every bar is.</li>
@@ -28,7 +28,7 @@
 
         <h3>3. Position from the Index, Height from the Data</h3>
         <p>
-            In a bar chart, each bar's horizontal position comes from its place in the table (first row, second row, and so on) and its height comes from the value in that row. Looping through the table's rows lets one script draw a chart with any number of bars.
+            In a bar chart, each bar's horizontal position comes from its place in the table (first row, second row, and so on) and its top comes from the value in that row. For our six-month table, item 1 of each row is the month and item 2 is pounds of recycling. The indexed loop computes a position for each row. This particular chart uses six fixed-width bars spaced 70 pixels apart; a differently sized table would need a different layout.
         </p>
 
         <div class="forYou">
@@ -37,10 +37,10 @@
                     <strong>Open Snap<em>!</em> and load today's starter project:</strong> Go to <a href="https://snap.berkeley.edu/run" target="_blank">snap.berkeley.edu/run</a>, log in, and drag the starter <code>.xml</code> file onto your Snap<em>!</em> window.
                 </li>
                 <li>
-                    <strong>Compare before you build:</strong> Look at the two charts provided on the Stage and decide what is different about them.
+                    <strong>Compare before you build:</strong> Inspect the table, hide its watcher, then use a and b to compare the two reference charts.
                 </li>
                 <li>
-                    <strong>Test scaling with easy numbers:</strong> Check that the lowest value lands at the baseline and the highest value lands at the top before you draw a full chart.
+                    <strong>Test scaling with easy numbers:</strong> Check that the lower and upper input bounds map to the baseline and top. Test a range that starts above zero as well.
                 </li>
             </ol>
         </div>
