@@ -8,25 +8,20 @@
     <body>
         <h2>Searching Lists and Counting Steps</h2>
         <p>
-            Two programs can give exactly the same answers and still differ enormously in how much work they do. When a list holds 16 items the difference is invisible, but when it holds millions, it decides whether a program responds instantly or never finishes. In this lab you will measure that difference by counting steps instead of timing a stopwatch.
+            Two programs can give exactly the same answers and still differ enormously in how much work they do. On a small list the difference may be barely noticeable, but on a very large list the choice of algorithm can make a program practical or impractical. In this lab you will measure that difference by counting steps instead of timing a stopwatch.
         </p>
 
         <h3>Search Is Everywhere</h3>
         <p>
             Almost everything a computer does for you starts with finding something in a very large collection.
         </p>
-        <ul>
-            <li>Google has said it handles more than 5 trillion searches a year.</li>
-            <li>Git, a tool programmers use to track changes, has a command that uses binary search to find which change introduced a bug: it asks about a change halfway through the history, then halves the range again.</li>
-            <li>Databases keep their records in sorted index structures so that finding one record among a billion takes only a few steps. These structures are close relatives of binary search.</li>
-        </ul>
         <p>
-            None of these could work if every search had to check every item. The question this lab asks is how fast &ldquo;fast&rdquo; really is, and what it costs to get there.
+            Think about finding a contact in your phone, searching a library catalog, or locating a record in a database. Organizing data in advance can make these searches much cheaper. The question this lab asks is how fast &ldquo;fast&rdquo; really is, and what it costs to get there.
         </p>
 
         <h3>1. Searching a List</h3>
         <p>
-            A <strong>search</strong> takes a target and a list and reports the position where the target sits, or a value such as 0 when it is not there. Every search has to <em>compare</em> the target with items in the list. The number of comparisons is a good measure of how much work the search does, and unlike a stopwatch it does not depend on how fast your computer is.
+            A <strong>search</strong> takes a target and a list and reports the position where the target sits, or a value such as 0 when it is not there. Every search has to <em>compare</em> the target with items in the list. In this lab we count one comparison for each item examined, even if the code uses both an equality test and a less-than test. This is a measure of search work, not elapsed time or the cost of building the list.
         </p>
 
         <h3>2. Linear Search</h3>
@@ -46,7 +41,7 @@
 
         <h3>4. Running Totals and Largest Items</h3>
         <p>
-            Many list tasks need an answer built up one item at a time. An <strong>accumulator</strong> is a variable that holds the answer so far while a loop visits each item. To add up a list, the answer so far starts at 0, because adding 0 changes nothing, and each item is added to it. To find the largest item, the answer so far cannot start at 0: a list of only negative numbers would then report 0, a value that is not in the list. Start with the first item instead, then replace the answer whenever a later item is bigger.
+            Many list tasks need an answer built up one item at a time. An <strong>accumulator</strong> is a variable that holds the answer so far while a loop visits each item. To add up a list, the answer so far starts at 0, because adding 0 changes nothing, and each item is added to it. To find the largest item, the answer so far cannot start at 0: a list of only negative numbers would then report 0, a value that is not in the list. Start with the first item instead, then replace the answer whenever a later item is bigger. The sum of an empty list is 0; our maximum reporter assumes the list has at least one item. You will build both reporters yourself in Part 5.
         </p>
         <p class="alert quoteBlue">
             <strong>Tip:</strong> Ask where an accumulator should start, and test it on a list of all negative numbers. If the starting value is not safe for every list, the block will eventually report a wrong answer.
@@ -67,11 +62,11 @@
         </div>
 
         <p class="alert quoteGreen">
-            <strong>Count the Steps, Not the Seconds:</strong> Counting comparisons gives the same answer on every computer and every run. That makes it possible to compare two algorithms fairly.
+            <strong>Count the Steps, Not the Seconds:</strong> For the same input and algorithm, counting comparisons gives the same answer on every run, regardless of computer speed. That makes it possible to compare two algorithms fairly.
         </p>
 
         <p class="alert quoteBlue">
-            <strong>Critical Computing Connection &mdash; Lookups at Scale:</strong> Every time a search engine, a map, or a phone's contacts app finds one record among millions, it relies on data that was organized in advance to make searching cheap. Someone chose how to organize it, and that choice decides what is fast and what is slow.
+            <strong>Critical Computing Connection &mdash; Lookups at Scale:</strong> Search engines, maps, and contacts apps often use data organized in advance to make searching cheap. Someone chose how to organize it, and that choice decides what is fast and what is slow.
         </p>
     </body>
 </html>
