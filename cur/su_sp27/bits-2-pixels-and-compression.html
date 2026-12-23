@@ -3,7 +3,7 @@
     <head>
         <meta charset="utf-8">
         <script type="text/javascript" src="/bjc-r/llab/loader.js"></script>
-        <title>Extra Credit: Pixels and Compression</title>
+        <title>Pixels and Compression</title>
     </head>
     <body>
         <h2>Pixels and Compression</h2>
@@ -18,7 +18,10 @@
 
         <h3>2. Compression</h3>
         <p>
-            <strong>Compression</strong> stores the same information in fewer bits. One simple method, <strong>run-length encoding</strong>, replaces a long run of the same bit with a count: instead of 00000000, store &ldquo;eight 0s.&rdquo; It works well when a picture has long runs and poorly when the bits keep changing. A repeating pattern such as 01010101 has no runs to take advantage of, and the counts can take <em>more</em> space than the original.
+            <strong>Compression</strong> aims to represent data using fewer bits. One simple method, <strong>run-length encoding</strong>, replaces a long run of the same bit with a count: instead of 00000000, store &ldquo;eight 0s.&rdquo; It works well when a picture has long runs and poorly when the bits keep changing. A repeating pattern such as 01010101 has only runs of length one, and the counts can take <em>more</em> space than the original.
+        </p>
+        <p>
+            In this lab, each row starts with a count of 0s, then a count of 1s, alternating until the row ends. If the row starts with 1, its first count is zero. For example, 00111100 becomes the counts 2, 4, 2; 11110000 becomes 0, 4, 4. Because the row width is known, the counts determine the original row exactly. Each count (0 through 8) takes four bits in our simplified model. We compare only the data bits, not the space for file headers, image dimensions, or other overhead.
         </p>
         <ul>
             <li><strong>Lossless</strong> compression lets you get back exactly the original, bit for bit.</li>
